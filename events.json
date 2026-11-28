@@ -2126,7 +2126,7 @@
     "start_utc": "2026-11-30T01:30:00Z",
     "duration_minutes": 30,
     "summary": "[宏观][已确认] 中国11月PMI",
-    "description": "北京时间11月30日9:30，洛杉矶11月29日17:30 PST。核对新订单、生产、价格和服务业活动。",
+    "description": "北京时间11月30日09:30，洛杉矶11月29日17:30 PST。核对新订单、出口订单、生产、出厂价和服务业活动；同看沪深北交易所北京时间11月30日起将融资买入最低保证金由100%调至80%后的成交和资金反应。政策影响流动性，不能替代企业需求或盈利验证。上交所说明：https://star.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261122_10838649.shtml",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
     "alarms": ["-P1D"]
@@ -2143,9 +2143,9 @@
   {
     "uid": "kioxia-jpx-ffw-step2-2026-11-30",
     "start_utc": "2026-11-30T00:00:00Z",
-    "duration_minutes": 900,
-    "summary": "[持仓][已确认] Kioxia自由流通权重第二阶段调整（PST 11月29日16:00窗口起）",
-    "description": "JPX确认Kioxia Holdings的自由流通权重在日本11月最后交易日第二阶段调整至0.5；本事件按东京交易日窗口换算为洛杉矶11月29日16:00至11月30日07:00 PST。检查指数资金、成交量、收盘竞价与供给吸收；权重调整本身不构成公司经营验证。",
+    "duration_minutes": 30,
+    "summary": "[持仓][已确认] 铠侠自由流通权重第二阶段调整｜东京开盘检查（PST 11月29日16:00）",
+    "description": "JPX确认铠侠自由流通权重在日本11月最后交易日第二阶段调整至0.5。仅在11月30日09:00 JST（11月29日16:00 PST）东京开盘设置单点复核。检查指数资金、成交量与供给吸收，必要时另看收盘竞价数据；被动流量和股价变化不等于订单或盈利变化。",
     "category": "持仓供给与指数",
     "url": "https://www.jpx.co.jp/news/6030/20260710-01.html",
     "alarms": ["-P30D", "-P7D"]
@@ -2155,7 +2155,7 @@
     "start_utc": "2026-12-04T13:30:00Z",
     "duration_minutes": 30,
     "summary": "[宏观][已确认] 美国11月非农与失业率",
-    "description": "BLS正式日历。核对就业、失业率、时薪和修订，更新利率与Market Level。",
+    "description": "BLS正式日历确认12月4日08:30 EST（05:30 PST）。核对就业、失业率、时薪、平均工时和前值修订，并观察实际利率、信用与广度是否同向；分开盘中波动与收盘Market Level。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
     "alarms": ["-P1D"]
@@ -2782,7 +2782,7 @@
     "start_utc": "2026-11-30T08:00:00Z",
     "duration_minutes": 60,
     "summary": "[持仓][已确认] 时代电气2026Q3业绩说明会（PST 00:00）",
-    "description": "公司公告确认北京时间11月30日16:00–17:00举行第三季度业绩说明会，对应PST 00:00–01:00。优先核对已验收轨交项目的实际回款和账期、功率半导体盈利及产品组合，再核对Q4经营现金流转正路径、自由现金流、采购付款、资本开支及关联方现金质量；说明会回答须与报表现金流交叉验证。",
+    "description": "公司公告确认北京时间11月30日16:00–17:00举行第三季度业绩说明会，对应PST 00:00–01:00。优先核对已验收轨交项目及旧应收的实际回款和账期、票据贴现及应付变化、功率半导体扣补助后盈利与产品组合；区分全年经营现金流和自由现金流转正门槛。说明会回答须与报表现金流交叉验证。",
     "category": "持仓业绩说明会",
     "url": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688187",
     "alarms": ["-P7D", "-P1D"]
@@ -2802,7 +2802,7 @@
     "start_utc": "2026-12-01T19:55:00Z",
     "duration_minutes": 30,
     "summary": "[观察名单][已确认] 格芯 GlobalFoundries｜UBS科技与AI会议发言（PST 11:55）",
-    "description": "格芯IR确认12月1日14:55 EST（11:55 PST）开始并提供直播，日历仅预留发言时段。重点核对硅光客户认证、量产爬坡和收入确认时间、产能利用率与毛利、资本开支及客户预付款；区分技术路线图、意向、约束订单和兑现收入。只有可量化的增量证据才用于更新盈利和估值假设。",
+    "description": "格芯IR确认12月1日14:55 EST（11:55 PST）开始并提供直播，日历仅预留发言时段。重点查硅光及SiGe哪些项目已由设计导入转为客户付费的规模出货、何时确认收入、能否抵消手机业务走弱；同步核对产能利用率、毛利、客户预付款与毛资本开支，区分扣除资本开支后的现金流和含政府补助等调整的公司口径。远期年化目标不当作已实现收入；与同日AWS和Marvell交叉核对，同一项目不重复计作独立证据。",
     "category": "观察名单公司会议",
     "url": "https://investors.gf.com/events/event-details/ubs-global-technology-and-ai-conference",
     "alarms": ["-P1D", "-PT30M"]
@@ -2825,6 +2825,128 @@
     "category": "观察名单公司会议",
     "url": "https://investors.gf.com/events/event-details/55th-annual-nasdaq-investor-conference",
     "alarms": ["-P1D", "-PT30M"]
+  },
+  {
+    "uid": "ratingdog-china-manufacturing-pmi-2026-11",
+    "start_utc": "2026-12-01T01:45:00Z",
+    "duration_minutes": 20,
+    "summary": "[宏观][预计窗口] 中国11月RatingDog制造业PMI（PST 11月30日17:45）",
+    "description": "工作计划的预计复核点为北京时间12月1日09:45，即美西11月30日17:45。尚未独立核到发布方针对本期的确切场次，届时以S&P Global发布为准。交叉比较官方PMI与该调查的新订单、出口订单、价格和库存；区分样本结构差异。",
+    "category": "宏观-中国",
+    "url": "https://www.pmi.spglobal.com/public/release/pressreleases",
+    "status": "TENTATIVE",
+    "alarms": [
+      "-P1D"
+    ]
+  },
+  {
+    "uid": "us-ism-manufacturing-jolts-2026-12-01",
+    "start_utc": "2026-12-01T15:00:00Z",
+    "duration_minutes": 25,
+    "summary": "[宏观][已确认] 美国11月ISM制造业与10月JOLTS（PST 07:00）",
+    "description": "ISM与BLS均排在12月1日10:00 EST。合并看制造业新订单、就业与支付价格，以及职位空缺、招聘、离职和裁员；区分增长降温和成本上涨，并观察实际利率与信用的反应。ISM日程：https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+    "category": "宏观-美国",
+    "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+    "alarms": [
+      "-P1D"
+    ]
+  },
+  {
+    "uid": "aws-reinvent-ceo-keynote-2026-12-01",
+    "start_utc": "2026-12-01T16:30:00Z",
+    "duration_minutes": 135,
+    "summary": "[行业验证][已确认] AWS re:Invent CEO主题演讲（PST 08:30）",
+    "description": "仅记录AWS官方日程中的CEO主题演讲（拉斯维加斯08:30–10:45 PST），不订阅整场大会。核对AI基础设施、互联和定制芯片哪些已面向付费客户正式上线、何时部署及规模；区分预览、意向和实际采购。后续与格芯和Marvell交叉核验，不能用AWS发布证明格芯已获单。",
+    "category": "半导体产业验证",
+    "url": "https://aws.amazon.com/events/reinvent/livestream/",
+    "alarms": [
+      "-P1D"
+    ]
+  },
+  {
+    "uid": "marvell-fy27-q3-earnings-call-2026-12-01",
+    "start_utc": "2026-12-01T21:30:00Z",
+    "duration_minutes": 60,
+    "summary": "[行业验证][已确认] Marvell FY27 Q3财报会（PST 13:30）",
+    "description": "Marvell IR确认12月1日13:30 PST（16:30 EST）财报电话会。对照AWS与格芯会议信息，核对光互联、定制芯片的实际出货、客户验收、库存及营收确认；区分同行需求和格芯自身的订单，同一项目不重复计作独立验证。",
+    "category": "半导体同行财报",
+    "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
+  },
+  {
+    "uid": "us-adp-employment-2026-12-02",
+    "start_utc": "2026-12-02T13:15:00Z",
+    "duration_minutes": 20,
+    "summary": "[宏观][已确认] 美国11月ADP私营就业（PST 05:15）",
+    "description": "ADP公告确认12月2日08:15 EST发布月报。看企业规模和行业新增就业、薪酬，以及前值修订；ADP不等同于BLS非农。",
+    "category": "宏观-美国",
+    "url": "https://mediacenter.adp.com/2026-11-04-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-86%2C000-Jobs-in-October",
+    "alarms": [
+      "-P1D"
+    ]
+  },
+  {
+    "uid": "aal-post-thanksgiving-fare-fuel-review-2026-12-02",
+    "start_utc": "2026-12-02T15:30:00Z",
+    "duration_minutes": 30,
+    "summary": "[持仓][研究检查] 美国航空 AAL｜节后票价与航煤复核（PST 07:30）",
+    "description": "一次性研究点，安排在EIA周报常规发布时间12月2日10:30 EST，不是美航业绩或指引发布。对照12月1日相同航线、舱等与提前期的含税票价样本，检查订座、客座率、运力和单位收入（TRASM），并用EIA航煤库存及美湾现货价格对照美航Q4指引中的每加仑约4.70美元燃油假设；重点判断节油是否被票价、客座率或非燃油成本抵消。挂牌价不是已售票价，TSA客流不是美航数据，现货不是季度实付成本；公司未披露的数值列待核。EIA现货：https://www.eia.gov/dnav/pet/hist/EER_EPJK_PF4_RGC_DPGD.htm ；美航指引：https://news.aa.com/news/news-details/2026/American-sets-new-revenue-records-amid-historic-fuel-cost-pressure-CORP-FI-10/default.aspx",
+    "category": "持仓周期验证",
+    "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+    "alarms": [
+      "-P1D"
+    ]
+  },
+  {
+    "uid": "us-initial-jobless-claims-2026-12-03",
+    "start_utc": "2026-12-03T13:30:00Z",
+    "duration_minutes": 15,
+    "summary": "[宏观][预约披露] 美国初请失业金（PST 05:30）",
+    "description": "按美国劳工部周四08:30 EST的常规发布时刻跟踪。核对初请、续请、四周均值和前值修订，注意感恩节周季调扰动；结合次日非农，不凭一周数字判断需求。",
+    "category": "宏观-美国",
+    "url": "https://oui.doleta.gov/unemploy/claims.asp",
+    "alarms": [
+      "-P1D"
+    ]
+  },
+  {
+    "uid": "us-ism-services-factory-orders-2026-12-03",
+    "start_utc": "2026-12-03T15:00:00Z",
+    "duration_minutes": 25,
+    "summary": "[宏观][已确认] 美国11月ISM服务业与10月工厂订单（PST 07:00）",
+    "description": "ISM与美国人口普查局分别于12月3日10:00 EST发布服务业PMI及制造业订单、出货和库存完整报告。检查新订单、服务需求、就业和支付价格；可作商务出行环境旁证，不等同于美航预订或单位收入。ISM日程：https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+    "category": "宏观-美国",
+    "url": "https://www.census.gov/manufacturing/m3/release_schedule.html",
+    "alarms": [
+      "-P1D"
+    ]
+  },
+  {
+    "uid": "umich-consumer-sentiment-preliminary-2026-12-04",
+    "start_utc": "2026-12-04T15:00:00Z",
+    "duration_minutes": 20,
+    "summary": "[宏观][已确认] 密歇根大学12月消费者调查初值（PST 07:00）",
+    "description": "密歇根大学确认12月4日10:00 EST公布初值。核对现况、预期及一年和长期通胀预期，再与当天非农修订、工资及利率反应交叉验证；不将调查意向当成实际消费。",
+    "category": "宏观-美国",
+    "url": "https://websites.umich.edu/~umsurvey/",
+    "alarms": [
+      "-P1D"
+    ]
+  },
+  {
+    "uid": "w49-weekly-flow-thesis-review-2026-12-04",
+    "start_utc": "2026-12-04T21:00:00Z",
+    "duration_minutes": 30,
+    "summary": "[市场Level][研究检查] W49收盘：广度、信用与格芯／美航证据验收（PST 13:00）",
+    "description": "正常交易时段结束后，结合非农和调查初值，检查等权与小盘广度、半导体相对强弱、十年实际利率、广谱高收益及CCC利差，分开盘中和收盘。格芯核对付费量产和资本开支后现金是否有增量；美航核对航油节省是否被单位收入或其他成本抵消。尚未公布的信用或公司数据标待核，不生成交易指令。",
+    "category": "市场Level与资金流",
+    "url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "nintendo-holiday-post-promo-review-2026-12-26",
