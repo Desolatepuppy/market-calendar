@@ -7,7 +7,9 @@
     "description": "国家统计局于北京时间8月17日10:00发布，换算为洛杉矶8月16日19:00 PDT。该组数据包括规模以上工业增加值、社会消费品零售总额、固定资产投资、房地产开发和销售、能源生产等；用于复盘小米需求、复旦/H3C下游与亚洲风险资产共因子，不自动触发交易。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "xiaomi-interim-2026-08-18",
@@ -17,7 +19,10 @@
     "description": "小米IR确认电话会为香港/北京时间8月18日19:30，即PDT 8月18日04:30。核对手机出货、ASP、毛利和渠道库存，AIoT收入/毛利，汽车交付、ASP、补贴、毛利与经营亏损，以及集团库存、资本开支和现金流；头条收入或调整利润不能替代这些核心指标。",
     "category": "持仓财报",
     "url": "https://ir.mi.com/events/event-details/2026-interim-results-announcement",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "fomc-minutes-2026-08-19",
@@ -27,7 +32,9 @@
     "description": "美联储正式日历节点。核对委员对通胀、就业、关税和降息门槛的分歧，更新短债收益率、美元和Market Level；与SGOV/Cash选择权直接相关，但单一措辞不构成部署指令。",
     "category": "宏观-美国",
     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-lpr-2026-08-20",
@@ -37,7 +44,9 @@
     "description": "LPR按制度于北京时间8月20日09:30公布，即PDT 8月19日18:30。检查1年期与5年期以上LPR、地产与私人信贷传导、人民币反应；用于评估小米、复旦、H3C及亚洲风险资产的流动性环境，不把单次降息或不降息直接转化为个股动作。",
     "category": "宏观-中国",
     "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2025092212550010243/index.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "taiwan-export-orders-2026-08-20",
@@ -46,7 +55,9 @@
     "description": "台湾经济部官方发布日历确认7月外销订单于当地时间8月20日公布，具体时刻未在日历中列示（TBA）。重点检查电子产品与资讯通信订单、美国/中国大陆及香港来源和同比基数，作为Kioxia、Nintendo、H3C供应链需求读穿；行业数据不能替代公司财报。",
     "category": "存储与亚洲需求",
     "url": "https://mnscdn.moea.gov.tw/MNS/dos_e/content/Content.aspx?menu_id=6747",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "japan-cpi-2026-08-21",
@@ -56,7 +67,9 @@
     "description": "日本统计局确认JST 8月21日08:30发布，即PDT 8月20日16:30；本次开始发布2025基年月报。检查全国核心通胀、服务与商品结构、日元和BOJ预期，评估Nintendo估值环境与亚洲风险偏好，不将单月通胀机械转化为交易。",
     "category": "宏观-日本",
     "url": "https://www.stat.go.jp/english/data/cpi/1582.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "spacex-unlock-2026-08-20",
@@ -66,7 +79,10 @@
     "description": "招股文件列示的70天批次，约3.190亿股取得理论出售资格；理论可流通不等于实际卖出。检查Form 144、大宗折价、成交量、原股东变现和长期资金承接，继续把供给吸收与业务thesis分开。",
     "category": "解禁与供给",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041013/japanfwp_06042026.htm",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "xiaomi-post-results-review-2026-08-20",
@@ -76,7 +92,9 @@
     "description": "香港时间8月19日09:30开盘，即PDT 8月18日18:30。结合电话会问答、手机与汽车经济性、库存和现金流复核市场吸收；先区分公司证据、估值变化和短期跳空，再记录会改变thesis的证据。",
     "category": "持仓复盘",
     "url": "https://ir.mi.com/financial-information/quarterly-results",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "hpq-pre-results-review-2026-08-24",
@@ -85,7 +103,10 @@
     "description": "财报日期与电话会时间已经官方确认。本节点更新一致预期、DRAM/client SSD成本与库存时滞、PC销量/ASP和渠道库存、Personal Systems与Print利润率、Q4指引、自由现金流及FY27恢复路径；行业价格只作输入，最终以HP公司证据为准。",
     "category": "持仓复盘",
     "url": "https://investor.hp.com/news-events/news/news-details/2026/HP-Inc--to-Announce-Third-Quarter-Fiscal-2026-Earnings-on-August-26-2026-and-to-Attend-Upcoming-Investor-Conferences/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-consumer-confidence-new-home-sales-2026-08-25",
@@ -95,7 +116,9 @@
     "description": "The Conference Board与美国人口普查局均确认于美东时间8月25日10:00、PDT 07:00发布。核对消费者预期、就业差值、新屋销量、库存月数与中位售价，判断高利率对消费和住房的传导；用于更新美债曲线、HP PC需求背景与Market Level，不把单一数据机械转化为交易。",
     "category": "宏观-美国",
     "url": "https://www.census.gov/construction/soc/schedule.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-treasury-2y-auction-2026-08-25",
@@ -105,7 +128,9 @@
     "description": "美国财政部8月20日正式公告：美东时间8月25日13:00、PDT 10:00截止竞争性投标。核对尾部/穿透、投标倍数、间接投标人与一级交易商获配，观察短端利率和SGOV再投资环境；拍卖结果是流动性输入，不单独构成部署指令。",
     "category": "宏观-美国",
     "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20260820_5.pdf",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "hpq-q3-2026-08-26-tentative",
@@ -115,7 +140,10 @@
     "description": "HP官方确认8月26日美股收盘后公布FY26 Q3业绩，并于PDT 14:30举行电话会。重点检查PC销量与ASP、渠道库存与提前采购、DRAM/client SSD成本传导、Personal Systems与Print利润率、自由现金流、Q4指引及FY27利润率恢复；Q3 headline不能覆盖forward guide风险。",
     "category": "持仓财报",
     "url": "https://investor.hp.com/news-events/news/news-details/2026/HP-Inc--to-Announce-Third-Quarter-Fiscal-2026-Earnings-on-August-26-2026-and-to-Attend-Upcoming-Investor-Conferences/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-pce-2026-08-26",
@@ -125,7 +153,9 @@
     "description": "BEA与美国人口普查局正式日历均为美东时间8月26日08:30、PDT 05:30。核对核心PCE环比、实际消费和收入、Q2 GDP修订与企业利润，以及核心资本品订单/出货；结合10年与30年收益率更新SGOV选择权、HP需求背景和Market Level，不以单一头条机械部署。",
     "category": "宏观-美国",
     "url": "https://www.bea.gov/news/schedule",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-treasury-5y-auction-2026-08-26",
@@ -135,7 +165,9 @@
     "description": "美国财政部8月20日正式公告：美东时间8月26日13:00、PDT 10:00截止竞争性投标。核对尾部/穿透、投标倍数、间接投标人与一级交易商获配，观察中段利率和风险资产资本成本；与同日PCE/GDP及晚间财报分开归因。",
     "category": "宏观-美国",
     "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20260820_7.pdf",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "nvidia-fy27-q2-2026-08-26",
@@ -145,7 +177,10 @@
     "description": "NVIDIA官方确认约PDT 13:20发布业绩、14:00召开电话会。仅作Kioxia、H3C、HD现代电气与CoreWeave的跨公司read-through：核对数据中心增速、客户集中、网络业务、Blackwell及后续平台供给、毛利率和客户资本开支；不能把NVDA头条直接等同于上述公司的thesis验证。",
     "category": "存储与AI基础设施",
     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Second-Quarter-Financial-Results/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "china-industrial-profits-2026-08-27-window",
@@ -156,7 +191,9 @@
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/zxfb/",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "bok-rate-decision-2026-08-27",
@@ -166,7 +203,9 @@
     "category": "宏观-韩国",
     "url": "https://www.bok.or.kr/eng/main/contents.do?menuNo=400022",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-treasury-7y-auction-2026-08-27",
@@ -176,7 +215,9 @@
     "description": "美国财政部8月20日正式公告：美东时间8月27日13:00、PDT 10:00截止竞争性投标。核对尾部/穿透、投标倍数、间接投标人与一级交易商获配，观察中长端期限溢价、成长股折现率与市场流动性；与Jackson Hole信号分开归因。",
     "category": "宏观-美国",
     "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20260820_6.pdf",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "warsh-jackson-hole-2026-08-28",
@@ -186,7 +227,9 @@
     "description": "美联储正式日历确认美东时间8月28日10:00、PDT 07:00发表主题演讲；Jackson Hole研讨会为8月27—29日。核对通胀反应函数、长期收益率、资产负债表与政策沟通，更新SGOV收益率、USD/JPY和Market Level；措辞变化需结合PCE与美债拍卖共同判断。",
     "category": "宏观-美国",
     "url": "https://www.federalreserve.gov/newsevents/2026-august.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "umich-final-2026-08-28",
@@ -196,18 +239,22 @@
     "description": "密歇根大学正式日历确认美东时间8月28日10:00、PDT 07:00发布。核对1年与长期通胀预期、消费者信心及预期分项，作为Warsh演讲同刻的市场背景；若价格波动，先区分数据冲击与政策措辞。",
     "category": "宏观-美国",
     "url": "https://www.sca.isr.umich.edu/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "hd-hyundai-electric-monthly-review-2026",
     "start_utc": "2026-08-28T15:00:00Z",
     "duration_minutes": 45,
-    "summary": "[观察名单][研究检查] HD现代电气订单与产能月检",
-    "description": "每月最后一个星期五核对公司IR/KRX的下一财报正式日期、北美及全球大单从框架合同到PO的转化、积压订单、利润率、阿拉巴马扩产进度和2027—28盈利修订。仍为0仓研究席位；公司质量、赔率与市场流动性必须分别判断。",
+    "summary": "[持仓][研究检查] HD现代电气订单与产能月检",
+    "description": "每月最后一个星期五核对IR/KRX财报日期、框架协议转正式PO、积压订单、交付、回款、利润率、阿拉巴马扩产及2027—28盈利修订。区分意向、正式订单与收入确认；新增研究证据不等于部署信号。",
     "category": "观察名单",
     "url": "https://www.hd-hyundaielectric.com/elect/en/IR/IRdata1.jsp",
     "rrule": "FREQ=MONTHLY;COUNT=12;BYDAY=-1FR",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "unisplendour-interim-expected-2026-08-29",
@@ -217,7 +264,10 @@
     "category": "持仓财报",
     "url": "https://www.cninfo.com.cn/new/commonUrl?url=data%2Fyuyuepilu",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "china-pmi-2026-08",
@@ -227,7 +277,9 @@
     "description": "国家统计局定于北京时间8月31日9:30发布，换算为洛杉矶8月30日18:30 PDT。核对制造业新订单、生产、价格和服务业活动，映射小米需求、H3C企业开支及复旦下游。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "memory-monthly-review-2026-08",
@@ -236,7 +288,9 @@
     "description": "结合用户持有的TrendForce月度合约价，检查NAND contract/spot、Enterprise SSD价格与库存、DRAM主流与旧制程分化，并单列NOR/SLC NAND。对Kioxia更新bit growth、ASP、库存、capex、Enterprise SSD/HBF；对上海复旦更新NVM需求、价格/毛利、订单与代工成本传导。主流存储上涨不能直接替代复旦公司证据。",
     "category": "存储监测",
     "url": "https://www.trendforce.com/presscenter/news/semiconductors/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "unisplendour-post-results-review-2026-08-31",
@@ -246,7 +300,9 @@
     "description": "用收入质量、毛利率、现金流、应收/库存和AI服务器订单验证经营改善，并核对公司是否公告业绩说明会及下一季报日期；融资改善不能替代主业回款。",
     "category": "持仓复盘",
     "url": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=000938&orgId=gssz0000938",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "hpq-memory-cost-gate-2026-08-31",
@@ -256,7 +312,9 @@
     "description": "用户月度合约价显示，8月笔记本DDR5实际均价高于旧预测，但月度涨幅仍明显低于7月，故应记录为“高于预期但尚未重新加速”。与HP Q4/FY27成本传导、PC单位量、Personal Systems核心利润率及Printing核心利润率交叉验证；价格变化只是thesis证据，不单独构成机械交易指令。",
     "category": "持仓复盘",
     "url": "https://www.trendforce.com/presscenter/news/semiconductors/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-lta-fcf-review-2026-08-31",
@@ -266,7 +324,9 @@
     "description": "核对多年LTA是否包含take-or-pay、最低采购量、价格下限、预付款或其他可执行约束；同步更新NAND/eSSD ASP与bit growth、库存、BiCS单位成本、长期投资计划及CapEx后自由现金流。LTA改善收入可见度不等于自动证明税后ROIC。",
     "category": "存储监测",
     "url": "https://www.kioxia-holdings.com/en-jp/ir.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "asia-exports-private-pmi-2026-08-31",
@@ -276,7 +336,9 @@
     "description": "美西PDT 8月31日17:00起检查韩国8月出口及半导体分项，18:45检查RatingDog中国制造业PMI。韩国总出口不能替代NAND证据；重点看半导体出口、私营制造业新订单/出口订单、投入价格与库存，映射Kioxia供需及复旦/H3C下游，但不据单月标题形成交易动作。",
     "category": "存储与中国需求",
     "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates?language=en",
-    "alarms": ["-PT1H"]
+    "alarms": [
+      "-PT1H"
+    ]
   },
   {
     "uid": "xiaomi-ev-deliveries-window-2026-09-01",
@@ -287,7 +349,9 @@
     "category": "持仓复盘",
     "url": "https://ir.mi.com/",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-jolts-ism-barr-2026-09-01",
@@ -297,7 +361,9 @@
     "description": "PDT 06:05 Fed理事Barr讲话；07:00 BLS发布7月JOLTS，ISM发布8月制造业PMI。重点看职位空缺/招聘/离职、ISM新订单、就业和价格；07:00后结合2Y、DXY、RSP/SPY及SOXX判断增长与通胀组合，不把第一根市场反应直接当作Market Level变化。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "nintendo-price-window-2026-09-01",
@@ -307,7 +373,9 @@
     "description": "欧美新价格生效后开始跟踪sell-through、渠道库存、促销、软件attach rate和硬件毛利；与日本数据及USD/JPY交叉验证。价格上涨后的需求韧性和软件飞轮若明显低于框架，将改变thesis。",
     "category": "持仓复盘",
     "url": "https://www.nintendo.co.jp/ir/en/index.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-micron-q4-date-check-2026-09-01",
@@ -317,7 +385,10 @@
     "category": "存储同行",
     "url": "https://investors.micron.com/events-and-presentations",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "boj-takata-speech-2026-09-02-jst",
@@ -327,7 +398,9 @@
     "description": "日本银行正式日程为日本时间9月2日10:30，换算为洛杉矶9月1日18:30 PDT。核对工资/通胀、政策正常化与国债购买措辞，并观察USD/JPY；政策措辞影响Nintendo的汇率折算和亚洲风险偏好，但不单独构成公司thesis变化。",
     "category": "宏观-日本",
     "url": "https://www.boj.or.jp/en/about/calendar/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "adp-employment-2026-09-02",
@@ -337,7 +410,9 @@
     "description": "PDT 05:15发布。作为周五非农前的私营就业预演，核对行业、企业规模与工资分布；ADP不替代BLS非农，也不单独改变Market Level或资本部署权限。",
     "category": "宏观-美国",
     "url": "https://adpemploymentreport.com/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "fed-beige-book-2026-09-02",
@@ -347,7 +422,9 @@
     "description": "美联储正式日历确认PDT 11:00发布。重点核对招聘、消费、制造业、贷款需求、库存和成本转嫁是否同步恶化，区分软着陆、需求衰退与滞胀；仅与利率、信用、波动率和市场宽度共振时才更新Market Level。",
     "category": "宏观-美国",
     "url": "https://www.federalreserve.gov/newsevents/2026-september.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "broadcom-hpe-q3-readthrough-2026-09-02",
@@ -357,7 +434,9 @@
     "description": "HPE电话会PDT 13:30，Broadcom电话会PDT 14:00。HPE核对AI服务器收入、订单、毛利、库存、现金流及H3C出售后的口径；Broadcom核对AI半导体收入、利润率、FCF与客户集中。两家公司只能提供Kioxia/H3C的行业read-through，不能替代LTA、NAND ASP、订单回款和公司自身利润质量。HPE官方来源：https://www.hpe.com/us/en/newsroom/press-release/2026/08/hpe-to-present-live-audio-webcast-of-fiscal-2026-third-quarter-earnings-conference-call.html",
     "category": "存储同行",
     "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-third-quarter-fiscal-year-2026-financial",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "unisplendour-h1-quality-dilution-audit-2026-09-02",
@@ -367,7 +446,9 @@
     "description": "在初步财报复核后做深度审计：拆解合并与H3C毛利率/净利率、经营现金流、应收、库存、预付款，量化AI服务器、交换机与超节点的收入、订单和回款；核对紫光计算机出表影响，并区分定增授权上限与最终发行股数、价格及实际摊薄。增长标题不能替代现金流和利润质量。",
     "category": "持仓复盘",
     "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524306.PDF",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "fudan-question-deadline-2026-09-03",
@@ -377,7 +458,10 @@
     "description": "公司公告确认预征集截至北京时间9月3日16:00，换算为洛杉矶PDT 01:00。优先提交可量化问题：7–8月NVM订单/出货/ASP、涨价覆盖晶圆与封测成本、渠道库存与回款、FPGA认证/订单/节点、H2经营现金流和资本开支；避免只问管理层定性展望。",
     "category": "持仓复盘",
     "url": "https://roadshow.sseinfo.com/stayTuned/40181",
-    "alarms": ["-P1D", "-PT3H"]
+    "alarms": [
+      "-P1D",
+      "-PT3H"
+    ]
   },
   {
     "uid": "us-waller-labor-ism-services-2026-09-03",
@@ -387,7 +471,9 @@
     "description": "PDT 05:30同时关注Fed理事Waller、初请失业金及Q2生产率/单位劳工成本修订；07:00发布ISM服务业。重点识别服务业就业与价格组合：就业跌破50而价格仍高属于滞胀式风险。NFP前不凭单项数据扩大部署，需结合2Y、DXY、VIX、信用和市场宽度。",
     "category": "宏观-美国",
     "url": "https://www.federalreserve.gov/newsevents/2026-september.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "fudan-h1-results-briefing-2026-09-04",
@@ -397,7 +483,10 @@
     "description": "公司公告确认北京时间9月4日16:00-17:00举行上证路演中心网络互动说明会，换算为洛杉矶PDT同日01:00-02:00；提问预征集截至北京时间9月3日16:00（PDT 01:00）。重点追问NVM与FPGA需求、NOR/SLC NAND价格和订单、产品毛利、资产减值与预计负债冲回、经营现金流、应收、库存、产业基金及H2可见度；区分行业价格顺风与公司实际兑现。",
     "category": "持仓财报",
     "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-18/688385_20260818_LBCR.pdf",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-payrolls-2026-09",
@@ -407,7 +496,9 @@
     "description": "BLS正式日历。核对非农、失业率、时薪和修订值，更新衰退/软着陆概率、利率路径与Market Level；SGOV/Cash部署节奏以多项证据共振为准。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "fudan-h1-briefing-evidence-2026-09-04",
@@ -417,7 +508,9 @@
     "description": "在北京时间9月4日16:00-17:00（洛杉矶PDT 01:00-02:00）说明会后，将管理层答复分为已确认、仍不确定和需要后续数据验证。重点核对NVM收入/毛利与涨价覆盖代工成本、H2订单和利用率、渠道库存、FPGA、经营现金流、应收库存及减值/冲回，不把行业价格顺风直接当作公司兑现。",
     "category": "持仓复盘",
     "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-18/688385_20260818_LBCR.pdf",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "weekly-market-level-close-2026-09-04",
@@ -427,7 +520,9 @@
     "description": "在非农及本周全部数据完成价格发现后，统一记录SPY回撤、2Y/30Y、DXY、VIX、HY OAS、RSP/IWM/SOXX与50日均线宽度。区分黄色Level 0、执行暂停与正式Level 1；宏观利多或利空本身不自动释放资本，仍需公司赔率和触发器共振。",
     "category": "组合复盘",
     "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "alarms": ["-PT1H"]
+    "alarms": [
+      "-PT1H"
+    ]
   },
   {
     "uid": "fudan-valuation-seat-review-2026-09-05",
@@ -437,7 +532,9 @@
     "description": "基于中报与9月4日说明会，重建熊/基准/牛三情景的12个月价值与预期回报，并严格分开公司资格、仓位上限、相对SGOV和边际持仓的席位价值、当前价格部署价值及Market Level执行条件。管理层答复全绿只代表进入估值审查，不自动产生交易。",
     "category": "持仓复盘",
     "url": "https://roadshow.sseinfo.com/stayTuned/40181",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-labor-day-market-holiday-2026-09-07",
@@ -446,7 +543,9 @@
     "description": "NYSE正式休市日。美股没有常规价格发现，SGOV及美股交易、结算与资金调度按券商实际安排核对；亚洲市场仍正常交易，不把假日流动性造成的跨市场价差误判为公司基本面变化。",
     "category": "宏观-美国",
     "url": "https://www.nyse.com/trade/hours-calendars",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "japan-gdp-second-preliminary-2026-q2",
@@ -456,7 +555,9 @@
     "description": "日本内阁府定于JST 9月8日08:50发布，换算为洛杉矶PDT 9月7日16:50。核对私人消费、企业投资、进出口及GDP平减指数修订，结合USD/JPY评估Nintendo和日本风险资产背景；宏观修订不替代公司销量、软件attach与利润证据。",
     "category": "宏观-日本",
     "url": "https://www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-trade-window-2026-09",
@@ -467,7 +568,9 @@
     "category": "宏观-中国",
     "url": "https://zj.singlewindow.cn/detail/article/2025_4/12_17/1765955546242_1.shtml",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-cpi-ppi-2026-09",
@@ -477,7 +580,9 @@
     "description": "国家统计局定于北京时间9月9日9:30发布，换算为洛杉矶9月8日18:30 PDT。核对核心消费、耐用品和生产资料价格，映射小米定价、H3C需求与复旦产业链价格环境。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "spacex-unlock-2026-09-09",
@@ -487,7 +592,10 @@
     "description": "约3.190亿股取得理论出售资格。检查实际减持、成交量、大宗折价与新增供给吸收；不把价格下跌自动解释为长期业务证伪。",
     "category": "解禁与供给",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041013/japanfwp_06042026.htm",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "eia-steo-2026-09",
@@ -497,7 +605,9 @@
     "description": "EIA正式日历确认美东时间9月9日约12:00至12:15发布，换算为洛杉矶PDT约09:00。核对全球原油供需、OPEC与非OPEC产量、库存、Brent/WTI路径及美国电力和天然气预测，复核油价冲击对通胀、利率和Market Level的传导；预测修订与实际库存分开记录。",
     "category": "宏观-能源",
     "url": "https://www.eia.gov/outlooks/steo/release_schedule.php",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "krx-kospi200-expiry-2026-09",
@@ -507,7 +617,9 @@
     "description": "KRX规则规定季度合约最后交易日为交割月第二个星期四；2026年9月对应KST 9月10日。事件覆盖KST 08:45至15:20，即洛杉矶PDT 9月9日16:45至23:20。关注尾盘成交、外资期货与现货联动及个股基差，避免把HD现代电气等韩国股票的到期日流量误判为公司层面因果。",
     "category": "宏观-韩国",
     "url": "https://open.krx.co.kr/contents/OPN/01/01040201/OPN01040201.jsp",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "tsmc-monthly-sales-2026-08",
@@ -517,7 +629,9 @@
     "description": "TSMC官方财务日历确认台北时间9月10日13:30发布，换算为洛杉矶PDT 9月9日22:30。核对月度增速与季度指引进度，并仅将其作为先进制程、AI算力和半导体需求的交叉证据；晶圆代工营收不能直接替代Kioxia NAND ASP、bit growth、库存或企业级SSD数据。",
     "category": "存储同行",
     "url": "https://investor.tsmc.com/english/financial-calendar",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "ecb-decision-2026-09-10",
@@ -527,7 +641,9 @@
     "description": "ECB官方周历确认欧洲当地时间9月10日14:15发布决定、14:45召开记者会、15:45发布宏观预测；按柏林夏令时换算为洛杉矶PDT 05:15、05:45和06:45。核对政策路径、通胀与增长预测、欧元及全球长端利率外溢，结合美国PPI判断美元与亚洲风险资产环境。",
     "category": "宏观-欧洲",
     "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-ppi-2026-09",
@@ -537,7 +653,9 @@
     "description": "BLS正式日历确认美东时间9月10日08:30发布，换算为洛杉矶PDT 05:30。核对最终需求核心PPI、服务与商品分项及可能进入核心PCE的组成，结合油价与ECB事件更新利率、美元和Market Level；不以单一headline机械部署。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "spacex-affiliate-sale-2026-09-10",
@@ -547,7 +665,10 @@
     "description": "此前已解锁关联人股份约4560万股开始具备出售条件；实际出售仍受Rule 144、Form 144及公司政策约束。观察是否出现关联人申报、折价大宗和市场承接。",
     "category": "解禁与供给",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041013/japanfwp_06042026.htm",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "eia-wpsr-labor-day-2026-09-10",
@@ -557,7 +678,9 @@
     "description": "EIA正式假日日历确认因9月7日联邦政府休假，本周主要周度石油数据改于美东时间9月10日12:00发布，换算为洛杉矶PDT 09:00；完整PDF/HTML随后更新。此项仅因本周油价与地缘风险直接影响通胀和Market Level而纳入，核对原油、汽油、馏分油库存、产量、进口与成品油需求，不恢复为常规每周提醒。",
     "category": "宏观-能源",
     "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "oracle-fy27-q1-earnings-2026-09-10",
@@ -567,7 +690,10 @@
     "description": "Oracle官方确认9月10日美股收盘后发布，电话会为美中时间16:00，即洛杉矶PDT 14:00。核对OCI增速、RPO合同质量与客户集中、从合同到可计费算力的交付、CapEx/融资/现金流及单位算力经济性；仅作为AI基础设施、Kioxia和HD现代电气的read-through，不把Oracle头条直接等同于相关公司thesis兑现。",
     "category": "观察名单-云与算力",
     "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-First-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "adobe-fy26-q3-earnings-2026-09-10",
@@ -577,7 +703,10 @@
     "description": "Adobe官方确认9月10日举行Q3 FY2026业绩电话会；洛杉矶PDT 14:00。核对收入、EPS、营业利润率、剔除并购后的有机ARR、AI产品货币化与GAAP现金转化，区分用户增长、定价和并购贡献；本事件用于研究验证，不自动产生组合动作。",
     "category": "观察名单-软件",
     "url": "https://www.adobe.com/investor-relations.html",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "spacex-flight14-date-check-2026-09-15",
@@ -587,7 +716,10 @@
     "category": "太空业务验证",
     "url": "https://www.faa.gov/space/stakeholder_engagement/spacex_starship",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-cpi-2026-09",
@@ -597,7 +729,9 @@
     "description": "BLS正式日历。核对核心CPI环比、住房和服务通胀，结合就业判断降息交易、美元与Market Level。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/2026/home.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-residential-prices-2026-08",
@@ -607,7 +741,9 @@
     "description": "北京时间9月15日09:30，洛杉矶9月14日18:30 PDT。国家统计局正式日程；核对一二三线城市新房与二手房环比、同比及城市分化，作为随后工业、消费、投资和房地产数据的需求背景。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-activity-2026-09",
@@ -617,7 +753,9 @@
     "description": "北京时间9月15日10:00，洛杉矶9月14日19:00 PDT。核对社零、工业、固定资产和地产，判断小米需求与复旦/H3C下游订单环境。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-retail-import-export-prices-2026-09-16",
@@ -627,7 +765,9 @@
     "description": "美国东部时间09月16日08:30，洛杉矶05:30 PDT；Census与BLS正式日程。核对核心零售、控制组、进口价格和出口价格，判断名义消费韧性是否伴随输入性通胀压力。",
     "category": "宏观-美国",
     "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-business-inventories-2026-09-16",
@@ -637,7 +777,9 @@
     "description": "美国东部时间09月16日10:00，洛杉矶07:00 PDT；Census正式日程。核对库存销售比、制造/批发/零售库存与销售的方向，避免把库存金额上升直接解释为真实需求改善。",
     "category": "宏观-美国",
     "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "fomc-decision-2026-09-16",
@@ -647,7 +789,9 @@
     "description": "美联储正式日程：洛杉矶09月16日11:00 PDT公布利率决议与SEP，11:30开始记者会。核对利率路径、核心通胀、就业和风险分布，更新短债收益率、美元及Market Level；不把市场预期当成已公布结果。",
     "category": "宏观-美国",
     "url": "https://www.federalreserve.gov/newsevents/2026-september.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "boe-decision-2026-09-17",
@@ -657,7 +801,9 @@
     "description": "伦敦09月17日12:00 BST，洛杉矶04:00 PDT；英国央行正式日程。核对政策利率、投票分布和通胀/需求措辞，观察全球长端利率与美元风险偏好的交叉影响。",
     "category": "宏观-英国",
     "url": "https://www.bankofengland.co.uk/events/upcoming-events",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-housing-claims-2026-09-17",
@@ -667,7 +813,9 @@
     "description": "美国东部时间09月17日08:30，洛杉矶05:30 PDT。Census确认8月新屋开工、许可和竣工发布时间；初请失业金按劳工部周四固定时刻发布。核对住宅供给、许可前瞻及初请四周均值，判断增长与就业是否同步转弱。",
     "category": "宏观-美国",
     "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "japan-cpi-2026-08",
@@ -677,7 +825,9 @@
     "description": "日本时间09月18日08:30 JST，洛杉矶09月17日16:30 PDT；日本政府统计综合窗口正式日程。核对全国核心CPI、核心核心CPI和服务通胀，为随后BOJ决议及USD/JPY反应提供通胀基线。",
     "category": "宏观-日本",
     "url": "https://www.e-stat.go.jp/release-calendar/detail/00200573/202609180830",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "boj-decision-2026-09-18-jst",
@@ -688,7 +838,9 @@
     "category": "宏观-日本",
     "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "boj-ueda-press-conference-2026-09-18-jst",
@@ -698,7 +850,9 @@
     "description": "日本银行正式日程：日本时间09月18日15:30 JST开始直播，洛杉矶09月17日23:30 PDT。核对植田行长对利率路径、通胀持续性、国债操作和汇率传导的表述，并与决议文本及USD/JPY市场反应分开判断。",
     "category": "宏观-日本",
     "url": "https://www.boj.or.jp/about/calendar/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-industrial-production-2026-09-18",
@@ -708,7 +862,9 @@
     "description": "美国东部时间09月18日09:15，洛杉矶06:15 PDT；美联储G.17正式日程。核对制造业产出、耐用品/科技相关分项和产能利用率，判断企业端需求、库存与定价压力；该发布日不是09月15日。",
     "category": "宏观-美国",
     "url": "https://www.federalreserve.gov/releases/g17/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "fudan-h1-30d-followup-2026-09-18",
@@ -717,7 +873,10 @@
     "description": "以已披露2026H1报告为新基线，复核NVM与FPGA需求、NOR/SLC NAND价格及客户订单、产品毛利、经营现金流、应收和库存变化；区分行业价格顺风与公司实际兑现，记录哪些证据强化或削弱thesis。",
     "category": "持仓复盘",
     "url": "https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&lang=EN&market=SEHK&stockId=99269",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "onon-investor-day-2026-09-21",
@@ -727,7 +886,10 @@
     "description": "公司已正式确认：苏黎世09月22日14:00 CEST、美国东部08:00、洛杉矶05:00 PDT开始直播；官方未给出结束时刻，本日历仅占位一小时。核对中期增长框架、美国批发重置、DTC与全价销售、毛利/EBITDA转化、库存、LightSpray和现金流；量化框架能否闭合将影响thesis。",
     "category": "持仓复盘",
     "url": "https://investors.on-running.com/news/news-details/2026/On-to-Host-Investor-Day-on-Tuesday-September-22-2026/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "jpx-cash-market-reopen-2026-09-24-jst",
@@ -737,7 +899,9 @@
     "description": "JPX确认日本现货市场9月21日至23日因节日休市，9月24日09:00 JST恢复早盘，换算为洛杉矶9月23日17:00 PDT。日本衍生品节日交易与现货不同，不可混同。复市后核对Nintendo与Kioxia日股价格、USD/JPY、Switch 2涨价后需求及NAND同行变化；Kioxia ADR假期内波动不能视为东京现货成交。",
     "category": "持仓交易安排",
     "url": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "spacex-unlock-2026-09-24",
@@ -747,7 +911,10 @@
     "description": "约3.284亿股取得理论出售资格。检查实际供给、成交量、折价和长线资金承接；继续等待解禁充分消化。",
     "category": "解禁与供给",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041013/japanfwp_06042026.htm",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "china-mid-autumn-stock-connect-closed-2026-09-25",
@@ -757,7 +924,9 @@
     "description": "香港/北京时间9月25日：上海及深圳A股因中秋节休市，沪深港股通南向与北向均暂停；香港证券市场不是当日公众假期，现货照常交易。本事件从香港预开市09:00 HKT起占位，换算为洛杉矶9月24日18:00 PDT。复旦、时代电气、小米等港股价格可继续变化，但港股通资金当日不可交易；先核对实际交易渠道与流动性，不把市场安排当作公司基本面事件。",
     "category": "市场交易安排",
     "url": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Reference-Materials/Trading-Hour%2C-Trading-and-Settlement-Calendar?sc_lang=en",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "investment-weekly-evidence-review-2026-09-25",
@@ -766,7 +935,9 @@
     "summary": "[研究检查] 9月21–25日持仓与Q4研究席位验收（PDT周五13:15）",
     "description": "美股周五收盘后验收本周证据，不预设交易：归档On投资者日对美洲批发、DTC、全价销售、库存与中期利润率的量化回答；核对Nintendo涨价后需求及Kioxia的LTA、eSSD、现金流，并为9月30日美光NAND/CapEx对照准备问题。复旦、紫光继续核对产品毛利、订单与回款；百胜中国拆门店回报、必胜客授权费节省与融资，住友电工拆AI信息通信利润对集团回报的净贡献。最后更新Market Level与周度净卖压S，区分已验证事实、研究推断和未确认事项。",
     "category": "研究复盘",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "boj-july-minutes-services-ppi-2026-09-28",
@@ -776,7 +947,9 @@
     "description": "日本银行确认JST 9月28日08:50发布，换算为洛杉矶9月27日16:50 PDT。分别读取7月会议纪要与8月企业服务价格：前者是旧会议记录，不能冒充9月会议的新立场；后者检查服务成本压力。用于更新日元、日本利率及Nintendo估值环境，不由单一措辞触发交易。",
     "category": "宏观-日本",
     "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-industrial-profits-2026-09-28",
@@ -786,7 +959,9 @@
     "description": "北京时间9月28日09:30发布，换算为洛杉矶9月27日18:30 PDT。拆分8月单月与累计增速，检查改善来自量、价格还是基数，并单列电子、电气机械、铁路设备与消费制造；行业利润不能替代复旦、H3C、时代电气或小米的公司证据。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-china-joint-arrangement-details-check-2026-09-28",
@@ -796,7 +971,9 @@
     "category": "宏观-中美政策",
     "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "nintendo-price-review-4w-2026-09-28",
@@ -806,7 +983,9 @@
     "description": "复核欧美sell-through、渠道库存、促销、软件attach、数字销售和USD/JPY，并与日本市场比较。Famitsu预告下一次周销文章于JST 9月28日发布，精确时刻TBA；其口径包含实体、下载卡及预装，不能直接替代全球非捆绑软件或利润数据。将硬件销量、硬件单位利润和软件利润分开，判断软件兑现能否抵消硬件成本压力。",
     "category": "持仓复盘",
     "url": "https://www.nintendo.co.jp/ir/en/finance/software/index.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "w40-execution-boundary-fudan-kioxia-holiday-2026-09-28",
@@ -814,7 +993,9 @@
     "summary": "[研究检查] W40执行边界：复旦退出口径、Kioxia公司行动与长假风险",
     "description": "周初先完成三项边界工作：确认上海复旦当前有效退出期限及Q3口径，核对所持Kioxia证券类型、券商通知和ADR公司行动，明确紫光/H3C跨A股长假的流动性窗口。只形成期限、证据和风险边界，不擅自生成交易数量；没有新增公司证据时默认不动。",
     "category": "研究复盘",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-jolts-2026-09-29",
@@ -824,7 +1005,9 @@
     "description": "BLS正式日历确认美东时间09月29日10:00发布，即洛杉矶07:00 PDT。联合检查职位空缺、招聘、离职和裁员是否共同降温，并与实际利率和Market Level交叉验证；不只用空缺总数推导政策或交易。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "w40-capital-seat-onon-yumc-2026-09-29",
@@ -832,7 +1015,9 @@
     "summary": "[研究检查] W40资本席位比较：On与百胜中国",
     "description": "只比较下一笔资本，而非重评全部公司：On核对美国DTC与终端全价销售、批发补单、折扣、库存及剔除退款后的经营杠杆；百胜中国拆分原有经营、许可费节省、融资税费及同店客流质量。回答谁的新证据更强、谁更少依赖乐观估值、谁的下行路径更易识别；证据不足则两者都不新增。",
     "category": "资本席位复核",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-adr-books-close-2026-09-29",
@@ -841,7 +1026,10 @@
     "description": "Citi存托凭证页面显示KXIAY（CUSIP 49726J108）于9月29日至10月13日暂停ADR发行与注销，原因为公司行动对账；这不等于二级市场停牌。核对券商通知、报价连续性、ADR与普通股比例及任何挂单，避免把办理暂停误读成无法交易。",
     "category": "持仓公司行动",
     "url": "https://depositaryreceipts.citi.com/adr/guides/pgm_dispabook.aspx?cusip=49726J108&pageId=15&subpageID=111",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "japan-retail-iip-2026-08",
@@ -851,7 +1039,9 @@
     "description": "日本经济产业省按JST 9月30日08:50发布，换算为洛杉矶9月29日16:50 PDT。检查实际零售动能、工业生产、出货与库存是否同向，并分开评估Nintendo需求、Kioxia电子周期及日元环境；单月总指数不替代公司利润验证。",
     "category": "宏观-日本",
     "url": "https://www.meti.go.jp/english/statistics/kohyo.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-pmi-2026-09",
@@ -861,7 +1051,9 @@
     "description": "北京时间9月30日9:30，洛杉矶9月29日18:30 PDT。核对新订单、生产、价格和服务业，映射小米、H3C和复旦需求共因子。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-pce-2026-09-30",
@@ -871,7 +1063,9 @@
     "description": "BEA确认美东时间9月30日08:30、即洛杉矶05:30 PDT同时发布8月个人收入与支出、Q2 GDP第三次估计，并启动2026年度国民与地区经济账户更新。必须分开回答：8月新增数据、Q2本次修订、2021Q1以来历史序列重估各说明什么；核对核心PCE、实际消费、GDP/GDI、企业利润与修订后的趋势，避免把历史下修误写成当月突然恶化。",
     "category": "宏观-美国",
     "url": "https://www.bea.gov/news/schedule",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-national-day-market-closure-2026-10-01",
@@ -881,7 +1075,10 @@
     "description": "上交所、深交所确认北京时间10月1日至7日休市，10月8日恢复；沪深港股通同期暂停，10月8日恢复。香港现货市场10月1日休市、10月2日恢复，但10月2日仍无南向资金参与。本事件按北京时间10月1日00:00换算为洛杉矶9月30日09:00 PDT设置窗口；重点是流动性与跨假期风险，不构成节前机械卖出理由。",
     "category": "市场交易安排",
     "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "micron-fy26-q4-earnings-call-2026-09-30",
@@ -891,7 +1088,10 @@
     "description": "Micron IR确认美山时间9月30日14:30 MDT召开FY26 Q4财报电话会，即洛杉矶9月30日13:30 PDT；财报稿精确发布时间未公告，本事件仅代表电话会。对Kioxia核对NAND bit growth、ASP、企业级SSD订单与库存、供给纪律、FY27 CapEx及HBM对NAND资本配置的挤出或支持；不从同行结果直接推出个股动作。",
     "category": "存储同行",
     "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-Fourth-Quarter-Results-on-September-30-2026/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-stock-split-adr-action-2026-10-01-jst",
@@ -901,7 +1101,11 @@
     "description": "普通股1拆3于日本时间2026年10月1日生效；本事件按东京开盘JST 10月1日09:00设置，即洛杉矶9月30日17:00 PDT。官方记录日为JST 9月30日。拆股不改变企业价值；Citi所列KXIAY当前比例为1份ADR对应0.1股普通股（普通股:ADR＝1:10），ADR分配安排仍须以存托行和券商最终通知为准。在公司行动结算前不按旧股数机械计算仓位，也不因拆股本身决定ADR与普通股切换。",
     "category": "持仓公司行动",
     "url": "https://ssl4.eir-parts.net/doc/285A/tdnet/2859912/00.pdf",
-    "alarms": ["-P30D", "-P7D", "-P1D"]
+    "alarms": [
+      "-P30D",
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "boj-opinions-tankan-summary-2026-10-01",
@@ -911,7 +1115,9 @@
     "description": "日本银行确认JST 10月1日08:50发布9月会议意见摘要以及9月短观概要/大纲，即洛杉矶9月30日16:50 PDT。核对后续加息门槛、企业景气、资本开支、汇率假设与盈利预期；用于Nintendo、Kioxia及住友电工研究，但日本宏观改善不等于个股利润自动上修。",
     "category": "宏观-日本",
     "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-ism-manufacturing-2026-10-01",
@@ -921,7 +1127,9 @@
     "description": "ISM官方日历确认美东时间10月1日10:00发布，即洛杉矶07:00 PDT。重点看新订单、生产、就业、客户库存与支付价格的组合，而不是只看总PMI；用于判断融资压力、工业需求与Market Level，不直接授权公司交易。",
     "category": "宏观-美国",
     "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "w40-deep-research-onon-sumitomo-2026-10-01",
@@ -929,7 +1137,9 @@
     "summary": "[研究检查] W40深研：先解决On决策缺口，否则住友电工",
     "description": "若本周出现可靠的On渠道、DTC、全价销售或库存证据，优先完成其健康调整与需求转弱两条路径的裁决；否则集中研究住友电工信息通信利润的出货、单价、产品组合与利润率桥，并检查汽车业务和扩产现金消耗。目标是形成保守、基础、较强三种利润路径，不把研究完成等同于建仓。",
     "category": "研究复盘",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "japan-tokyo-cpi-jobs-tankan-full-2026-10-02",
@@ -939,7 +1149,9 @@
     "description": "东京9月CPI与日本8月就业数据于JST 10月2日08:30起发布，BOJ短观完整数据集于08:50发布；换算为洛杉矶10月1日16:30与16:50 PDT。结合通胀、就业、企业盈利、资本开支与汇率假设更新日本风险资产环境；分清宏观估值变化和Nintendo/Kioxia/住友自身利润证据。",
     "category": "宏观-日本",
     "url": "https://www.stat.go.jp/english/data/cpi/1582.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "memory-monthly-review-2026-09",
@@ -948,7 +1160,9 @@
     "description": "复核DRAM/NAND合约价、NAND现货、Enterprise SSD价格/库存、主流与旧制程分化，并单列NOR/SLC NAND。对Kioxia更新bit growth、ASP、库存、capex、Enterprise SSD/HBF及HBM资本替代；对上海复旦更新NVM需求、价格/毛利、订单和代工成本传导。主流存储上涨不能直接替代复旦公司证据。",
     "category": "存储监测",
     "url": "https://www.trendforce.com/presscenter/news/semiconductors/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "hpq-september-dram-final-2026-09-30",
@@ -957,7 +1171,10 @@
     "description": "在8月笔记本DDR5实际均价高于旧预测后，核对9月最终均价及Q4曲线。重点观察价格是否重新加速、NAND是否同步上行，以及机构是否下修HP FY27 EPS或Personal Systems恢复路径；成本上涨只有传导到公司利润率或指引时才形成公司级红灯。",
     "category": "持仓复盘",
     "url": "https://www.trendforce.com/presscenter/news/semiconductors/",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "spacex-google-ai-delivery-2026-09-30",
@@ -966,7 +1183,11 @@
     "description": "SEC披露的Cloud Service Agreement要求SpaceX在9月30日前向Google提供约11万颗NVIDIA GPU及相关算力；若未完成，一月宽限期后Google可终止合同，或按已交付规模下调月费。核对实际交付、付费/可计费容量、利用率与Revenue/GW；按时交付是经营验证，但不单独证明CapEx/GW和税后ROIC。",
     "category": "AI算力验证",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041150/spacexagreementfwp.htm",
-    "alarms": ["-P30D", "-P7D", "-P1D"]
+    "alarms": [
+      "-P30D",
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-payrolls-2026-10",
@@ -976,7 +1197,9 @@
     "description": "BLS正式日历。核对就业、失业率、时薪和修订值，更新利率、美元和Market Level。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "investment-weekly-evidence-review-2026-10-02",
@@ -985,7 +1208,9 @@
     "summary": "[研究检查] W40非农后作战计划验收（PDT周五13:15）",
     "description": "美股周五收盘后只回答四个问题：本周哪些盈利假设真的改变；哪些价格变化创造新赔率；哪些原定计划应取消、保留或提前；下周最值得投入研究精力的是谁。同步更新Market Level、实际利率和周度卖压；逐项归档Nintendo、On、百胜中国、时代电气、Kioxia、小米、复旦与H3C的新增证据。若没有更强的综合理由，完全不交易是合格结果。",
     "category": "研究复盘",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "w41-capital-trigger-baseline-2026-10-05",
@@ -993,7 +1218,9 @@
     "summary": "[研究检查] W41资本与触发器基线确认",
     "description": "下周只更新证据、灯号、赔率和资金可用性，不擅自重写既有触发器；Kioxia执行已批准的新版，其余七只当前持仓继续沿用既定门槛。优先研究Nintendo北美提价需求与非捆绑软件利润、Kioxia新增公司级验证及ADR处理；同时维护上海复旦与紫光/H3C退出路线、百胜中国价格路线、时代电气经营门、On库存/渠道证据和小米复合红灯。研究完成不等于获得资本席位，证据不足时默认不动。",
     "category": "研究复盘",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-ism-services-2026-10-05",
@@ -1003,7 +1230,9 @@
     "description": "ISM正式日历确认美东时间10月5日10:00发布，即洛杉矶07:00 PDT。联合检查商业活动、新订单、就业、订单库存和支付价格；服务需求转弱而价格仍高属于不利组合。用于更新实际利率、信用和Market Level，不由单一总指数直接生成交易动作。",
     "category": "宏观-美国",
     "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "marvell-investor-day-2026-10-06",
@@ -1012,7 +1241,9 @@
     "description": "Marvell官方确认10月6日上午在纽约举行投资者日并提供网络直播，但未公开精确开始时刻，因此不按06:00 PDT假定。只提取能够改变AI互联、定制计算、数据中心存储控制器及需求时点的新信息；一般TAM叙事、管理层远期目标或同行股价反应不能替代Kioxia的NAND ASP、bit growth、库存、企业级SSD和现金证据。",
     "category": "存储同行",
     "url": "https://investor.marvell.com/news-events/ir-calendar/detail/20261006-marvell-investor-day-2026",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-treasury-3y-auction-2026-10-06",
@@ -1022,7 +1253,9 @@
     "description": "美国财政部10月1日公告：美东时间10月6日13:00、即洛杉矶10:00 PDT截止竞争性投标，发行规模580亿美元。核对尾部/穿透、投标倍数、间接投标人与一级交易商获配，结合短端与曲线反应评估美元防御资产收益和市场流动性；拍卖结果不单独构成股票部署指令。",
     "category": "宏观-美国",
     "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261001_2.pdf",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-treasury-10y-auction-2026-10-07",
@@ -1032,7 +1265,9 @@
     "description": "美国财政部10月1日公告：美东时间10月7日13:00、即洛杉矶10:00 PDT截止竞争性投标，续发规模390亿美元。重点检查尾部、投标倍数、间接投标人与一级交易商承接，并观察实际利率和估值敏感资产反应；将融资环境与公司盈利证据分开。",
     "category": "宏观-美国",
     "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261001_3.pdf",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "fomc-september-minutes-2026-10-07",
@@ -1042,7 +1277,9 @@
     "description": "美联储确认美东时间10月7日14:00、即洛杉矶11:00 PDT发布9月15—16日会议纪要。核对委员对通胀、就业、关税、资产负债表和后续政策门槛的分歧；纪要记录的是会议信息集，必须结合会后数据解释，用于更新美元防御资产收益、USD/JPY和Market Level，不把旧信息当成新政策决定。",
     "category": "宏观-美国",
     "url": "https://www.federalreserve.gov/newsevents/2026-october.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-ashare-stock-connect-reopen-2026-10-08",
@@ -1052,7 +1289,9 @@
     "description": "上交所确认中国当地10月8日起A股开市并恢复港股通服务；本事件按北京时间09:30开盘设置，即洛杉矶10月7日18:30 PDT。检查长假消息集中定价、上海复旦与紫光/H3C价格路线，以及港股资金流恢复；10月5—7日港股现货波动没有南向资金参与，不能直接解释为南向态度。",
     "category": "市场交易安排",
     "url": "https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20260917_10832484.shtml",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "circana-us-games-august-2026-release-2026-10-08",
@@ -1070,7 +1309,9 @@
     "description": "TSMC官方财务日历确认台北时间10月8日13:30发布，换算为洛杉矶10月7日22:30 PDT。核对9月同比/环比、Q3累计与公司指引进度，仅作为AI算力、先进制程和半导体需求交叉证据；晶圆代工营收不能直接推导Kioxia NAND ASP、上海复旦利润或企业级SSD兑现。",
     "category": "存储同行",
     "url": "https://investor.tsmc.com/english/financial-calendar",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-initial-claims-2026-10-08",
@@ -1080,7 +1321,9 @@
     "description": "美国劳工部每周四美东时间08:30发布，即洛杉矶05:30 PDT。核对初请、续请、四周均值和历史修订，判断就业降温是否扩大；单周波动须与JOLTS、非农和ISM就业分项共同解释，不直接改变公司评级。",
     "category": "宏观-美国",
     "url": "https://www.dol.gov/newsroom/releases/ETA",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-treasury-30y-auction-2026-10-08",
@@ -1090,7 +1333,9 @@
     "description": "美国财政部10月1日公告：美东时间10月8日13:00、即洛杉矶10:00 PDT截止竞争性投标，续发规模220亿美元。重点检查尾部、投标倍数、间接需求和一级交易商承接，并观察长端实际利率、期限溢价与高估值资产反应；不把单场拍卖机械翻译成个股交易。",
     "category": "宏观-美国",
     "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261001_4.pdf",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-adr-stock-distribution-check-2026-10-08",
@@ -1100,7 +1345,10 @@
     "category": "持仓公司行动",
     "url": "https://depositaryreceipts.citi.com/adr/notices/corpActions.aspx?pageId=3&subpageid=6",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-peer-q3-date-check-2026-10-08",
@@ -1110,7 +1358,10 @@
     "category": "存储同行",
     "url": "https://www.samsung.com/global/ir/ir-events-presentations/events/",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "fudan-q3-date-check-2026-10-08",
@@ -1121,7 +1372,10 @@
     "category": "持仓财报",
     "url": "https://www3.hkexnews.hk/reports/bmn/ebmn_c.htm",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "spacex-unlock-2026-10-09",
@@ -1131,7 +1385,10 @@
     "description": "约3.284亿股取得理论出售资格。检查Form 144、实际成交、折价与供给吸收。",
     "category": "解禁与供给",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041013/japanfwp_06042026.htm",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "umich-consumer-prelim-2026-10-09",
@@ -1141,7 +1398,9 @@
     "description": "密歇根大学正式日历确认美东时间10月9日10:00、即洛杉矶07:00 PDT发布。核对消费者信心、当前状况、预期及1年/长期通胀预期，并结合实际收入、就业和油价判断消费背景；为Nintendo、On和百胜中国需求假设提供宏观输入，但不能替代公司渠道、客流或利润证据。",
     "category": "宏观-美国",
     "url": "https://data.sca.isr.umich.edu/fetchdoc.php?docid=79628",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "investment-weekly-evidence-review-2026-10-09",
@@ -1150,7 +1409,9 @@
     "summary": "[研究检查] W41资本与证据验收（PDT周五13:15）",
     "description": "收盘后验收五项：KXIAY股份、成本、报价及权益是否一致；美元现金/SGOV、短期美国国债、日元专项储备与各平台近期可部署资金是否清楚；八只当前持仓只记录相对10月3日基线的新增证据；继续不动、百胜价格路线、Nintendo条件追加及Kioxia公司级硬绿路线分别缺什么；上海复旦、紫光/H3C及小米的既定减仓/证伪路线是否仍有效。为10月12日日本休市及美国银行/债市假日提前核对结算，不把股票可交易等同于跨平台资金正常到账。",
     "category": "研究复盘",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "nintendo-q2-date-check-2026-10-12",
@@ -1161,7 +1422,10 @@
     "category": "持仓财报",
     "url": "https://www.nintendo.co.jp/ir/en/schedule/index.html",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "japan-us-holiday-settlement-2026-10-12",
@@ -1170,7 +1434,9 @@
     "description": "JPX现货市场因Sports Day休市（OSE衍生品节日交易开放）；NYSE股票市场正常交易，但SIFMA建议美元固定收益市场全天休市，Federal Reserve Financial Services除FedNow外关闭。核对SGOV/美债成交、券商结算、换汇与跨平台到账时间，不把美股可交易等同于债券和现金结算正常，也不把日本衍生品价格当作东京现货成交。",
     "category": "市场日历",
     "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-u-s-columbus-day-and-japan-health-and-sports-day-holidays-2026",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "japan-cgpi-2026-10",
@@ -1180,7 +1446,9 @@
     "description": "日本银行确认JST 10月13日08:50发布，换算为洛杉矶10月12日16:50 PDT。核对国内企业物价、进口价格和日元计价成本压力，结合USD/JPY评估Nintendo及日本风险资产的利润与估值背景；单月CGPI不替代公司销量、成本和毛利证据。",
     "category": "宏观-日本",
     "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-cpi-ppi-2026-10",
@@ -1190,7 +1458,9 @@
     "description": "北京时间10月14日9:30，洛杉矶10月13日18:30 PDT。核对消费与生产资料价格，映射小米定价和科技硬件需求。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-cpi-2026-10",
@@ -1200,7 +1470,9 @@
     "description": "BLS正式日历。核对核心通胀、住房和服务价格，更新利率路径、美元和Market Level。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/2026/home.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "fed-beige-book-2026-10-14",
@@ -1210,7 +1482,9 @@
     "description": "美联储正式日历确认美东时间10月14日14:00、洛杉矶11:00 PDT发布。核对十二辖区的消费、就业、工资、价格、信贷和企业投资措辞，重点辨别增长放缓与价格压力是否同时扩散；用于更新利率路径和Market Level，不把定性措辞机械转化为交易。",
     "category": "宏观-美国",
     "url": "https://www.federalreserve.gov/newsevents/2026-october.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "tsmc-q3-earnings-2026-10-15",
@@ -1220,7 +1494,10 @@
     "description": "TSMC官方确认台北时间10月15日14:00–15:30召开财报会，即洛杉矶10月14日23:00至10月15日00:30 PDT。核对先进制程需求、AI/非AI结构、毛利率、资本开支、CoWoS与客户库存，只作为半导体需求和资本周期read-through；晶圆代工结果不能替代Kioxia NAND ASP、bit growth、Enterprise SSD、库存和现金流证据。",
     "category": "存储同行财报",
     "url": "https://investor.tsmc.com/english/quarterly-results/2026/q3",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-ppi-retail-claims-2026-10-15",
@@ -1230,7 +1507,9 @@
     "description": "BLS与Census正式日程确认美东时间10月15日08:30发布9月PPI和9月零售销售；DOL周度初请通常同刻发布，即洛杉矶05:30 PDT。核对核心PPI及PCE相关分项、零售控制组、初请/续请和四周均值，判断通胀、消费与就业是否形成同向压力；需与CPI、Beige Book、利率和信用共同解释。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/2026/home.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-business-inventories-2026-10-15",
@@ -1240,7 +1519,9 @@
     "description": "Census正式日程确认美东时间10月15日10:00、洛杉矶07:00 PDT发布8月制造与贸易库存及销售。核对库存销售比、制造/批发/零售库存与销售方向，区分价格抬升、主动补库和被动积压；不要把库存金额增加直接解释为真实需求改善。",
     "category": "宏观-美国",
     "url": "https://www.census.gov/mtis/release_schedule.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "warsh-imf-fireside-2026-10-16-bangkok",
@@ -1250,7 +1531,9 @@
     "description": "IMF年会正式日程确认为曼谷时间10月16日10:30–11:00，换算为洛杉矶10月15日20:30–21:00 PDT。重点检查通胀目标、增长与AI生产率、政策路径及全球流动性措辞，并观察2Y/30Y、美元、VIX和信用反应；讲话本身不替代FOMC决定。",
     "category": "宏观-央行",
     "url": "https://www.imf.org/en/meetings/2026/annual/schedule",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-import-export-prices-2026-10-16",
@@ -1260,7 +1543,9 @@
     "description": "BLS正式日程确认美东时间10月16日08:30、洛杉矶05:30 PDT发布。核对非燃料进口价格、资本品与消费品输入成本、出口价格及汇率传导，结合PPI判断外生成本压力；单项数据不直接改变公司评级。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/2026/home.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-industrial-production-2026-10-16",
@@ -1270,7 +1555,9 @@
     "description": "美联储正式日历确认美东时间10月16日09:15、洛杉矶06:15 PDT发布。核对制造业、采矿、公用事业和产能利用率，结合订单、库存与利率判断工业周期；用于Market Level和跨行业背景，不替代持仓公司的订单、毛利与现金流证据。",
     "category": "宏观-美国",
     "url": "https://www.federalreserve.gov/newsevents/2026-october.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-q2-date-check-2026-10-15",
@@ -1280,7 +1567,10 @@
     "description": "Kioxia官方IR News确认JST 10月30日18:45发布FY26 Q2/H1业绩，换算为洛杉矶10月30日02:45 PDT；官方当前确认的是财报发布时间，若另有业绩会时刻须继续以IR更新为准。核对NAND bit growth/份额、ASP、BiCS cost/bit、库存、应收、CapEx、Enterprise SSD/HBF及H1普通自由现金流；只靠ASP或收入超预期不能替代利润质量和资本回报验证。",
     "category": "持仓财报",
     "url": "https://www.kioxia-holdings.com/en-jp/ir/news.html",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "xiaomi-q3-date-check-2026-10-15",
@@ -1290,7 +1580,10 @@
     "description": "小米IR确认香港时间11月24日19:30举行2026Q3业绩电话会，对应PST 11月24日03:30；业绩同日公布，但官方尚未确认报告发布的具体分钟。复核手机出货/ASP/毛利、内存成本传导、AIoT收入与毛利、汽车交付与单位经济性，以及集团库存、资本开支、经营现金流和自由现金流；不把标题利润机械转化为交易动作。",
     "category": "持仓财报",
     "url": "https://ir.mi.com/events/event-details/xiaomi-corporation-2026-third-quarter-results-announcement",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "china-activity-2026-10",
@@ -1300,7 +1593,9 @@
     "description": "北京时间10月19日10:00，洛杉矶10月18日19:00 PDT。核对Q3 GDP、9月社零、工业增加值、固定资产投资、房地产与就业数据；用于判断消费、制造业和私人投资是否同步改善，以及对中国消费与科技链的共因子影响。宏观数据只更新环境判断，不替代公司的收入、毛利和现金流证据。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "hkex-chung-yeung-holiday-2026-10-19",
@@ -1309,7 +1604,9 @@
     "description": "港交所官方日历确认10月19日香港证券市场休市，10月20日恢复交易；部分MSCI、货币及利率衍生品仍可进行假日交易，不能据此视为港股现货市场开放。用于安排港股价格、结算与跨市场信息差观察。",
     "category": "市场安排",
     "url": "https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-10-16&sc_lang=en",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "onon-q3-date-channel-check-2026-10-19",
@@ -1319,7 +1616,10 @@
     "description": "On官方确认11月10日美股盘前发布2026Q3业绩，并于美东08:00、欧洲中部14:00、洛杉矶05:00 PST举行财报会。检查固定汇率收入、DTC与批发、美国渠道、全价销售、毛利/调整后EBITDA、费用率、库存增速，以及关税退款或一次性项目对利润质量的影响。",
     "category": "持仓财报",
     "url": "https://investors.on-running.com/news/news-details/2026/On-to-Release-Third-Quarter-2026-Results-on-Tuesday-November-10-2026/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "spacex-q3-date-check-2026-10-20",
@@ -1329,7 +1629,10 @@
     "category": "观察名单",
     "url": "https://www.sec.gov/edgar/browse/?CIK=1181412&owner=exclude",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-housing-starts-permits-2026-10-20",
@@ -1339,7 +1642,9 @@
     "description": "美国人口普查局正式日历确认美东时间10月20日08:30、洛杉矶05:30 PDT发布。核对建筑许可、开工、完工，以及独栋与多户住宅分项；结合利率与工业需求判断增长环境，不把单月波动直接映射为公司结论。",
     "category": "宏观-美国",
     "url": "https://www.census.gov/construction/soc/schedule.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "halliburton-q3-earnings-2026-10-20",
@@ -1349,7 +1654,10 @@
     "description": "Halliburton官方确认财报会于美东时间10月20日09:00、洛杉矶06:00 PDT举行。作为能源服务链研究映射，核对国际与中东活动、2027客户预算、定价与设备利用率、分部利润率、经营现金流和营运资本；区分油价上涨与实际服务活动改善。",
     "category": "观察名单财报",
     "url": "https://ir.halliburton.com/node/36576",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "meta-q3-earnings-2026-10-21",
@@ -1359,7 +1667,9 @@
     "description": "Meta官方确认10月21日美股收盘后发布业绩，并于洛杉矶13:30 PDT举行电话会。作为AI基础设施需求环境证据，核对2026–27资本开支、数据中心投产节奏、折旧与自由现金流、建设回报和管理层对供给约束的表述；云厂资本开支不能直接证明Kioxia获得订单或实现NAND ASP。",
     "category": "存储行业数据",
     "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-to-Announce-Third-Quarter-2026-Results/default.aspx",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "lrcx-september-quarter-earnings-2026-10-21",
@@ -1369,7 +1679,10 @@
     "description": "Lam Research官方确认洛杉矶时间10月21日14:00 PDT举行九月季财报会。LRCX在组合框架中属于雇主股权风险，本事件只作半导体设备与存储资本开支read-through，不构成主动配置节点。核对NAND技术迁移与晶圆产能投资、客户预算和交付节奏、服务收入、毛利率及自由现金流。",
     "category": "存储行业数据",
     "url": "https://investor.lamresearch.com/2026-09-30-Lam-Research-Corporation-Announces-September-Quarter-Financial-Conference-Call",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "circana-us-games-september-2026-release-2026-10-22",
@@ -1379,7 +1692,10 @@
     "category": "持仓行业数据",
     "url": "https://bsky.app/profile/matpiscatella.bsky.social/post/3mx7mcg5ias2o",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "deckers-fy27-q2-earnings-2026-10-22",
@@ -1389,7 +1705,9 @@
     "description": "Deckers官方确认10月22日美东16:30、洛杉矶13:30 PDT举行财报会。作为On/HOKA直接同行对照，检查跑鞋需求、HOKA增长、美国与国际渠道、批发补单、DTC、折扣和全价销售、库存增速、毛利率及全年指引；同行强弱只构成旁证，不替代On自身经营数据。",
     "category": "持仓同行财报",
     "url": "https://ir.deckers.com/news-events/press-releases/detail/665/deckers-brands-announces-conference-call-to-review-second-quarter-fiscal-2027-earnings-results",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "japan-cpi-2026-09",
@@ -1399,7 +1717,9 @@
     "description": "日本官方发布日为JST 10月23日08:30，换算为洛杉矶10月22日16:30 PDT。核对全国总合、核心与核心核心通胀，区分商品和服务，并结合BOJ与USD/JPY更新日本资产的汇率和利率环境；不要与东京CPI混淆。",
     "category": "宏观-日本",
     "url": "https://www.e-stat.go.jp/release-calendar/statistics/00200573",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "hd-hyundai-electric-q3-window-2026-10-23",
@@ -1409,7 +1729,10 @@
     "description": "HD现代电气于10月20日发布IR通知，确认韩国时间10月27日14:00举行2026年第三季度经营业绩说明会及Q&A，换算为洛杉矶时间10月26日22:00 PDT。IR材料将在说明会当天上传公司网站；10月20日只是会议通知，不是第三季度业绩已经发布。按主投资研究框架检查新增订单与积压、框架合同转PO、北美变压器交付与定价、营业利润率、产能爬坡/阿拉巴马扩产、现金流，以及美国数据中心和公用事业项目许可或延期是否改变2027—28盈利兑现；不把行业需求标题直接当作公司验证。",
     "category": "观察名单",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261020800731",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "slb-q3-earnings-2026-10-23",
@@ -1419,7 +1742,10 @@
     "description": "SLB官方确认美东时间10月23日07:00发布业绩、09:30举行财报会，对应洛杉矶04:00与06:30 PDT。本事件以业绩发布时刻开始并覆盖电话会。核对国际与中东收入和订单、数字化/生产系统、定价、利润率、自由现金流及2027客户预算；与Halliburton交叉验证能源服务景气。",
     "category": "观察名单财报",
     "url": "https://investorcenter.slb.com/news-releases/news-release-details/slb-announces-date-third-quarter-2026-results-conference-call",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "umich-sentiment-final-2026-10-23",
@@ -1429,7 +1755,9 @@
     "description": "密歇根大学官方日历确认美东时间10月23日10:00、洛杉矶07:00 PDT发布10月终值。核对相对初值的修订、现况与预期、1年和长期通胀预期及耐用品购买条件；用于消费与利率环境复核，不替代单一公司的需求证据。",
     "category": "宏观-美国",
     "url": "https://www.sca.isr.umich.edu/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "w42-research-close-2026-10-23",
@@ -1439,7 +1767,9 @@
     "description": "周五统一收口本周新增证据：完成Kioxia旧/新盈利模型桥、HD现代电气与潍柴动力对比；整合中国Q3与9月数据、HAL/SLB能源服务信号、Circana美国游戏月报以及LRCX对存储资本开支的read-through。仅更新事实、机构观点、推断与尚未验证项，不预设交易动作。",
     "category": "研究复盘",
     "url": "https://desolatepuppy.github.io/market-calendar/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "spacex-unlock-2026-10-26",
@@ -1449,7 +1779,10 @@
     "description": "合同节点为10月24日周六，公开市场最早10月26日交易；约3.284亿股取得理论出售资格。检查实际卖压与供给吸收。",
     "category": "解禁与供给",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041013/japanfwp_06042026.htm",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "nintendo-price-review-8w-2026-10-26",
@@ -1459,7 +1792,9 @@
     "description": "复核欧美销量、软件attach、促销/库存、硬件毛利、全年指引和汇率；把涨价需求弹性与财报验证分开记录。",
     "category": "持仓复盘",
     "url": "https://www.nintendo.co.jp/ir/en/index.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "macronix-q3-earnings-2026-10-27",
@@ -1469,7 +1804,10 @@
     "description": "旺宏官方确认台湾时间10月27日16:00、洛杉矶01:00 PDT举行Q3线上法说会。作为上海复旦成熟存储的优先同行验证，检查NOR与SLC NAND价格、位元/出货、客户订单、渠道和公司库存、产能利用率、供给纪律及毛利率；HBM或主流NAND上涨不能替代成熟NVM证据。",
     "category": "持仓同行财报",
     "url": "https://www.mxic.com.tw/en-us/about/investor-relations/Pages/quarterly-results.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "sk-hynix-q3-earnings-2026-10-28-kst",
@@ -1479,7 +1817,10 @@
     "description": "SK hynix官方确认KST 10月28日09:00、洛杉矶10月27日17:00 PDT举行财报会，业绩稿将在会前发布。对Kioxia重点检查NAND与eSSD、Solidigm、位元出货、ASP、库存、供给纪律和资本开支，并把HBM/DRAM与NAND分开；同行结果不直接替代Kioxia的实现价格与现金流。",
     "category": "存储同行财报",
     "url": "https://news.skhynix.com/en/q3-2026-earnings-conference-call-invitation/",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "fomc-decision-2026-10-28",
@@ -1489,7 +1830,9 @@
     "description": "美联储正式日历确认10月28日洛杉矶11:00 PDT发布政策声明、11:30举行主席记者会。本事件覆盖两段；核对利率决定、投票分歧、通胀与就业判断、资产负债表及后续政策路径，更新短债收益率、美元、折现环境和Market Level，不能只看是否加息。",
     "category": "宏观-美国",
     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "alphabet-q3-earnings-2026-10-28",
@@ -1499,7 +1842,10 @@
     "description": "Alphabet确认10月28日洛杉矶13:30 PDT举行财报会，业绩稿在会前发布。核对Google Cloud需求、AI资本开支、数据中心投产与供给限制、折旧、自由现金流和AI商业化回报；仅作为Kioxia企业级存储需求环境的旁证，不直接证明订单或ASP。",
     "category": "存储行业数据",
     "url": "https://abc.xyz/investor/",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "microsoft-fy27-q1-earnings-2026-10-28",
@@ -1509,7 +1855,10 @@
     "description": "Microsoft官方新闻稿确认10月28日美股收盘后发布FY2027 Q1业绩，并于洛杉矶14:30 PDT举行电话会。检查Azure需求、算力供给、现金资本开支、融资租赁、折旧、经营现金流与自由现金流，区分核心业务现金变弱与扩张支出增长更快；只作为企业级存储和电力基础设施需求环境证据，不直接替代Kioxia或HD现代电气自身订单。",
     "category": "存储行业数据",
     "url": "https://news.microsoft.com/source/2026/10/07/microsoft-announces-quarterly-earnings-release-date-69/",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "samsung-q3-earnings-2026-10-29-kst",
@@ -1519,7 +1868,10 @@
     "description": "Samsung官方确认KST 10月29日10:00、洛杉矶10月28日18:00 PDT举行Q3财报会。分开检查NAND、DRAM与HBM：NAND位元出货、ASP、库存、企业级SSD、供给纪律和资本开支最直接关联Kioxia；HBM景气不能自动转化为NAND盈利验证。",
     "category": "存储同行财报",
     "url": "https://www.samsung.com/global/ir/ir-events-presentations/events/",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-pce-2026-10-29",
@@ -1529,7 +1881,9 @@
     "description": "BEA正式日历确认美东时间10月29日08:30、洛杉矶05:30 PDT同时发布2026Q3 GDP初值及9月个人收入与支出。分开核对实际GDP、私人国内最终销售、消费和企业投资，以及核心PCE、实际消费和收入；用于更新真实需求、通胀、利率路径与Market Level，不以单一标题解释Fed前一日决定。",
     "category": "宏观-美国",
     "url": "https://www.bea.gov/news/schedule",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "stmicroelectronics-q3-earnings-2026-10-29",
@@ -1539,7 +1893,10 @@
     "description": "STMicroelectronics官方确认10月29日09:30 CET、洛杉矶01:30 PDT举行财报会。作为时代电气功率半导体业务旁证，检查汽车与工业需求、SiC价格和利用率、渠道库存、毛利率及资本开支；不能据此判断时代电气轨交主业订单和回款。",
     "category": "持仓同行财报",
     "url": "https://investors.st.com/node/19176/pdf",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "starbucks-fy26-q4-earnings-2026-10-29",
@@ -1549,7 +1906,10 @@
     "description": "Starbucks官方确认10月29日美股收盘后发布业绩，并于洛杉矶13:15 PDT举行电话会。作为百胜中国消费旁证，重点检查中国同店客流、客单价、促销、门店经济性和利润率；咖啡消费与促销不能直接等同肯德基或必胜客需求。",
     "category": "持仓同行财报",
     "url": "https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Announces-Q4-and-Full-Fiscal-Year-2026-Results-Conference-Call/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "sandisk-fy27-q1-earnings-2026-10-29",
@@ -1559,7 +1919,10 @@
     "description": "Sandisk官方确认10月29日洛杉矶13:30 PDT举行财报会。作为Kioxia最直接的NAND同行和合资制造伙伴之一，检查NAND ASP与位元出货、企业级SSD、客户协议、库存、供给纪律、合资制造成本、资本开支及自由现金流；同行高价不能替代Kioxia自身产品结构。",
     "category": "存储同行财报",
     "url": "https://investor.sandisk.com/news-releases/news-release-details/sandisk-report-first-quarter-fiscal-year-2027-results-october-29",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "amazon-q3-earnings-2026-10-29",
@@ -1569,7 +1932,10 @@
     "description": "Amazon官方确认10月29日洛杉矶14:00 PDT举行Q3财报会。检查AWS需求、数据中心容量投入、资本开支与融资、折旧、自由现金流和AI投入回报；作为企业级存储需求环境证据，不从AWS增长直接推导Kioxia订单或实现ASP。",
     "category": "存储行业数据",
     "url": "https://press.aboutamazon.com/2026/10/amazon-com-to-webcast-third-quarter-2026-financial-results-conference-call",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "times-electric-q3-board-2026-10-30",
@@ -1580,7 +1946,10 @@
     "category": "持仓财报",
     "url": "https://www3.hkexnews.hk/reports/bmn/ebmn_c.htm",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-jpx-ffw-step1-2026-10-30",
@@ -1590,7 +1959,10 @@
     "description": "JPX确认Kioxia Holdings的自由流通权重在日本10月最后营业日第一阶段调整至0.325。指数修正采用修正日前一营业日价格，因此把日本10月29日15:30收盘竞价列为重点观察点，换算为洛杉矶10月28日23:30 PDT；10月30日为正式适用日。检查被动配置、提前套利、成交量、收盘竞价与后续供给吸收；该机制事件不是经营证据，也不保证形成单向买入或卖出。",
     "category": "持仓供给与指数",
     "url": "https://www.jpx.co.jp/news/6030/20260710-01.html",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "boj-decision-2026-10-30-jst",
@@ -1601,7 +1973,9 @@
     "category": "宏观-日本",
     "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-eci-2026-q3-2026-10-30",
@@ -1611,7 +1985,9 @@
     "description": "BLS正式日历确认美东时间10月30日08:30、洛杉矶05:30 PDT发布2026Q3就业成本指数。核对工资与福利成本的季环比和同比、私人部门与政府部门差异，判断薪资通胀黏性及其对后续Fed路径、长短端利率和Market Level的影响；不把单季工资成本直接转换成个股动作。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/2026/10_sched.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "memory-monthly-review-2026-10",
@@ -1620,7 +1996,9 @@
     "description": "复核合约价、NAND现货、Enterprise SSD价格/库存、供给纪律和旧制程分化，并单列NOR/SLC NAND。更新Kioxia bit growth、ASP、库存、capex、Enterprise SSD/HBF与HBM替代；同步核对上海复旦NVM需求、价格/毛利、订单和代工成本传导。",
     "category": "存储监测",
     "url": "https://www.trendforce.com/presscenter/news/semiconductors/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "unisplendour-q3-appointment-2026-10-30",
@@ -1631,7 +2009,10 @@
     "category": "持仓财报",
     "url": "https://www.cninfo.com.cn/new/commonUrl?url=data%2Fyuyuepilu",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "apple-fy26-q4-earnings-2026-11-02",
@@ -1641,7 +2022,10 @@
     "description": "Apple官方确认11月2日洛杉矶14:00 PST举行FY2026 Q4财报会。对Kioxia关注iPhone及其他设备的存储容量、区域需求和库存，对小米关注高端手机竞争；Apple终端销量不能直接验证其NAND采购价格或供应商份额。",
     "category": "持仓同行财报",
     "url": "https://investor.apple.com/investor-relations/",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-dst-end-2026-11-01",
@@ -1651,7 +2035,9 @@
     "description": "NIST确认美国2026年夏令时于当地11月1日02:00结束，时钟拨回至01:00；此后洛杉矶采用PST（UTC−8）。亚洲公司当地时刻不变，但换算后的洛杉矶时刻比夏令时期间晚一小时。",
     "category": "市场时间",
     "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-ism-manufacturing-2026-11-02",
@@ -1661,7 +2047,9 @@
     "description": "ISM官方日历确认11月2日美东10:00、洛杉矶07:00 PST发布10月制造业PMI。重点采集新订单、生产、就业、库存与价格分项，判断制造业需求和成本压力；数据本身不自动构成交易触发器。",
     "category": "宏观-美国",
     "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "japan-cash-market-holiday-2026-11-03-jst",
@@ -1671,7 +2059,9 @@
     "description": "JPX确认日本时间11月3日文化日现货市场休市；对应洛杉矶11月2日16:00 PST起的日本交易日。JPX衍生品假日交易另行开放，ADR仍按美国市场交易。比较任天堂、铠侠等日股与ADR/海外同业表现时，不把不同交易日的价格直接视为同步反应。",
     "category": "市场-日本",
     "url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-jolts-2026-11-03",
@@ -1681,7 +2071,9 @@
     "description": "美国劳工统计局确认11月3日美东10:00、洛杉矶07:00 PST发布9月JOLTS。采集职位空缺、招聘、离职和裁员，结合非农与工资判断劳动力市场降温程度；单月波动需与趋势交叉验证。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/2026/home.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-general-election-2026-11-03",
@@ -1690,7 +2082,10 @@
     "description": "美国联邦选举委员会确认2026年联邦大选日为11月3日。关注国会控制权及其对关税、税收、财政支出和产业政策预期的影响；民调与初步计票存在误差和延迟，不把未确认结果直接转化为组合动作。",
     "category": "宏观-美国政策",
     "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-ism-services-2026-11-04",
@@ -1700,7 +2095,9 @@
     "description": "ISM官方日历确认11月4日美东10:00、洛杉矶07:00 PST发布10月服务业PMI。采集商业活动、新订单、就业与价格分项，评估消费与服务通胀韧性，并与百胜中国等公司自身数据严格分开。",
     "category": "宏观-美国",
     "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "yum-china-q3-materials-review-2026-11-04",
@@ -1709,7 +2106,9 @@
     "description": "在11月3日财报会后取得并复核完整逐字稿/Q&A，不以prepared remarks代替全场回答。重点拆分KFC与Pizza Hut同店销售的客流和客单、Core OP中许可费节省、收购融资与净增厚、餐厅利润率、扩店回报及归母自由现金流；记录仍未回答的问题，不为复核节点预设评级或交易结论。",
     "category": "持仓复核",
     "url": "https://ir.yumchina.com/news-releases/news-release-details/yum-china-report-third-quarter-2026-financial-results",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-productivity-costs-2026-q3-2026-11-05",
@@ -1719,7 +2118,9 @@
     "description": "美国劳工统计局确认11月5日美东08:30、洛杉矶05:30 PST发布Q3生产率与成本初值。采集非农商业部门生产率、产出、工时、时薪与单位劳工成本，辅助判断工资通胀和利润率环境。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/2026/home.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "w45-earnings-trigger-review-2026-11-06",
@@ -1728,7 +2129,9 @@
     "description": "在百胜中国、任天堂和美国就业数据完成后收口本周研究：汇总AMD、Supermicro、Qualcomm、Arm、Sony与Microchip对AI服务器、NAND、手机和工业半导体的旁证，并严格与持仓公司自身结果分开；为时代电气拆解客户回款、应收库存、供应商账期和融资，为11月10日On建立固定汇率收入、DTC/批发、全价销售、利润率和库存基线。只整理证据与待验证项，不制造新评级或交易触发器。",
     "category": "研究复盘",
     "url": "https://desolatepuppy.github.io/market-calendar/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "onsemi-q3-earnings-2026-11-02",
@@ -1738,7 +2141,10 @@
     "description": "onsemi官方确认11月2日美东17:00、洛杉矶14:00 PST举行财报会。作为时代电气功率半导体周期旁证，检查汽车与工业需求、SiC价格和产能利用率、渠道库存、利润率及资本开支；不能据此判断中国轨交主业。",
     "category": "持仓同行财报",
     "url": "https://investor.onsemi.com/news-releases/news-release-details/onsemi-announce-third-quarter-financial-results-3",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "skyworks-fy26-q4-earnings-2026-11-03",
@@ -1748,7 +2154,10 @@
     "description": "Skyworks官方确认11月3日美东16:30、洛杉矶13:30 PST举行FY2026 Q4财报会。作为小米及智能手机供应链旁证，检查中国Android需求、移动业务收入与内容量、渠道库存、价格和毛利率，以及与Qorvo合并后的口径变化；不能把射频前端结果直接等同于小米手机销量或利润率。",
     "category": "持仓同行财报",
     "url": "https://investors.skyworksinc.com/news-releases/news-release-details/skyworks-sets-date-fourth-quarter-fiscal-2026-earnings-release",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "amd-fy26-q3-earnings-2026-11-03",
@@ -1758,7 +2167,10 @@
     "description": "AMD官方确认11月3日美东17:00、洛杉矶14:00 PST举行2026Q3财报会。作为铠侠、现代电气及AI基础设施需求旁证，检查数据中心与Instinct/EPYC收入、客户部署节奏、供给与库存、毛利率、下一季指引及客户资本开支；GPU或服务器收入强弱不能直接替代NAND ASP、铠侠现金流或电力设备订单验证。",
     "category": "持仓同行财报",
     "url": "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "supermicro-fy27-q1-earnings-2026-11-03",
@@ -1768,7 +2180,10 @@
     "description": "Supermicro官方确认11月3日美东17:00、洛杉矶14:00 PST举行FY2027 Q1财报会。作为铠侠、H3C研究链和数据中心电力需求旁证，检查AI服务器与机架交付、存储配置、GPU可得性、订单与积压、客户集中、毛利率、库存、应收和经营现金流；初步收入上修不能替代最终财务报表及现金质量。",
     "category": "持仓同行财报",
     "url": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Provides-First-Quarter-of-Fiscal-Year-2027-Preliminary-Business-Update/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "qualcomm-fy26-q4-earnings-2026-11-04",
@@ -1778,7 +2193,10 @@
     "description": "Qualcomm官方确认11月4日美股收盘后发布FY2026 Q4业绩，并于洛杉矶13:45 PST举行财报会。作为小米和Android手机链旁证，检查手机芯片出货与ASP、中国渠道库存、Snapdragon高端份额、IoT/汽车、许可业务、毛利率和下一季指引；Qualcomm出货不能直接替代小米自身手机销量、定价或汽车业务验证。",
     "category": "持仓同行财报",
     "url": "https://investor.qualcomm.com/news-events/press-releases/news-details/2026/Qualcomm-Schedules-Fourth-Quarter-and-Fiscal-2026-Earnings-Release-and-Conference-Call/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "arm-fy27-q2-earnings-2026-11-04",
@@ -1788,7 +2206,10 @@
     "description": "Arm官方确认11月4日洛杉矶14:00 PST举行FY2027 Q2财报会。作为AI计算、智能手机及边缘设备旁证，检查版税与许可收入、Armv9和CSS渗透、数据中心与手机终端结构、中国收入、研发费用及下一季指引；Arm平台增长不能直接证明小米、铠侠或AMD的公司级利润兑现。",
     "category": "持仓同行财报",
     "url": "https://investors.arm.com/financials/quarterly-annual-results",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "microchip-fy27-q2-earnings-2026-11-05",
@@ -1798,7 +2219,10 @@
     "description": "Microchip官方确认11月5日美东17:00、洛杉矶14:00 PST举行FY2027 Q2财报会。作为复旦微电、时代电气及工业半导体周期旁证，检查工业/汽车需求、订单与取消、渠道库存、工厂利用率、定价、毛利率和现金流；产品组合差异较大，不能把Microchip周期直接套用到FPGA、NVM或功率半导体。",
     "category": "持仓同行财报",
     "url": "https://ir.microchip.com/news-events/ir-calendar/detail/20261105-microchips-q2fy27-financial-results-conference-call",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "yum-china-q3-earnings-2026-11-03",
@@ -1808,7 +2232,10 @@
     "description": "百胜中国官方确认11月3日美股盘前发布业绩，并于美东07:00、洛杉矶04:00 PST举行电话会。检查同店交易量与客单价、KFC/Pizza Hut拆分、餐厅利润率、新店回报、外卖与促销、经营现金流及股东回报；星巴克中国仅作消费旁证。",
     "category": "持仓财报",
     "url": "https://ir.yumchina.com/news-releases/news-release-details/yum-china-report-third-quarter-2026-financial-results",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "sony-fy26-q2-earnings-2026-11-05-jst",
@@ -1818,7 +2245,10 @@
     "description": "Sony官方确认JST 11月5日15:30发布资料、16:30举行Q2说明会，对应洛杉矶11月4日22:30与23:30 PST。本事件覆盖两段。作为Nintendo行业对照，检查游戏硬件/软件结构、第一方内容、网络服务、库存、利润及全年指引；Sony结果不能替代Nintendo自身Switch 2销量和软件绑定率。",
     "category": "持仓同行财报",
     "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "china-pmi-2026-10",
@@ -1828,7 +2258,9 @@
     "description": "北京时间10月31日9:30，洛杉矶10月30日18:30 PDT。核对新订单、生产、价格与服务业活动。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-payrolls-2026-11",
@@ -1838,7 +2270,9 @@
     "description": "BLS正式日历。核对就业、失业率、时薪和修订，更新利率与Market Level。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-cpi-ppi-2026-11",
@@ -1848,7 +2282,9 @@
     "description": "北京时间11月9日9:30，洛杉矶11月8日17:30 PST。核对消费与生产资料价格，映射小米和硬件产业链。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "korea-margin-collateral-relief-2026-11-09",
@@ -1858,7 +2294,9 @@
     "description": "韩国四大经济金融主管机构宣布，自KST 11月9日周一起三个月暂停证券公司股票融资贷款140%抵押维持率要求；本事件按韩国开盘09:00换算为洛杉矶11月8日16:00 PST，覆盖当地交易时段。观察强平卖压、KOSPI/KOSDAQ成交与外资流向；监管缓冲只影响市场流动性，不能替代HD现代电气或韩国公司经营证据。",
     "category": "市场-韩国流动性",
     "url": "https://rki.kbs.co.kr/service/news_view.htm?Seq_Code=205393&lang=e",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "taiwan-trade-2026-10-release-2026-11-09",
@@ -1868,7 +2306,9 @@
     "description": "台湾财政部确认台北时间11月9日16:00发布10月海关进出口统计，换算为洛杉矶11月9日00:00 PST。核对电子零组件、资通产品、美国/中国订单与进口设备，仅作为AI和亚洲科技需求交叉证据；不能直接替代Kioxia NAND ASP、bits、库存或企业级SSD验证。",
     "category": "宏观-亚洲贸易",
     "url": "https://www.mof.gov.tw/eng/singlehtml/6642?cntId=7ccdf37a317b4f7da3716dc263f28feb",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-treasury-3y-auction-2026-11-09",
@@ -1878,7 +2318,9 @@
     "description": "美国财政部季度再融资公告确认美东11月9日13:00、洛杉矶10:00 PST拍卖580亿美元3年期国债。核对尾部/穿透、投标倍数、间接投标人与一级交易商获配，并与10年和30年拍卖合并评估利率供给、SGOV收益率及Market Level；单次结果不自动触发部署。",
     "category": "宏观-美国国债",
     "url": "https://home.treasury.gov/news/press-releases/sb0678",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "boj-summary-opinions-2026-11-10-jst",
@@ -1888,7 +2330,9 @@
     "description": "日本银行确认JST 11月10日08:50发布10月29–30日会议意见摘要，换算为洛杉矶11月9日15:50 PST。核对通胀、工资、加息条件、国债操作和汇率措辞，结合USD/JPY评估Nintendo、Kioxia及日元专项弹药背景；摘要不等同于新政策决定。",
     "category": "宏观-日本央行",
     "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "tsmc-october-revenue-2026-11-10-tpe",
@@ -1898,7 +2342,10 @@
     "description": "TSMC官方财务日历确认台北时间11月10日13:30发布10月营收，换算为洛杉矶11月9日21:30 PST。核对同比/环比、Q4累计进度与AI/非AI需求，只作为先进制程和半导体资本周期旁证；晶圆代工营收不能直接推导Kioxia NAND价格、bits或现金流。",
     "category": "持仓同行数据",
     "url": "https://investor.tsmc.com/english/financial-calendar",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-treasury-10y-auction-2026-11-10",
@@ -1908,7 +2355,9 @@
     "description": "美国财政部季度再融资公告确认美东11月10日13:00、洛杉矶10:00 PST拍卖420亿美元10年期国债。核对尾部/穿透、投标倍数、间接投标人与一级交易商获配，重点观察期限溢价、美元和高估值资产资本成本；与同日CPI分开归因。",
     "category": "宏观-美国国债",
     "url": "https://home.treasury.gov/news/press-releases/sb0678",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "coreweave-q3-earnings-2026-11-10",
@@ -1918,7 +2367,10 @@
     "description": "CoreWeave官方确认美东11月10日17:00、洛杉矶14:00 PST举行2026Q3财报会。作为SpaceX AI算力和数据中心电力需求read-through，核对收入/GW、利用率、客户集中与合同期限、资本开支、融资成本、经营现金流和GPU经济折旧；CoreWeave结果不能替代SpaceX自身Capex/GW、税后ROIC或客户续约披露。",
     "category": "观察名单同行财报",
     "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Announces-Date-of-Third-Quarter-2026-Financial-Results-and-Conference-Call/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-veterans-day-fixed-income-2026-11-11",
@@ -1927,7 +2379,9 @@
     "description": "SIFMA确认11月11日建议美元计价固定收益市场全天休市。股票市场不在该SIFMA休市范围内；关注国债、公司债和二级货币市场流动性下降对价格发现与跨市场信号的影响，不把稀疏成交误判为利率趋势。",
     "category": "市场-假日流动性",
     "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendation-in-the-u-s-the-u-k-and-japan-for-the-u-s-veterans-day-holiday-2026",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "xiaomi-double11-review-2026-11-11",
@@ -1937,7 +2391,9 @@
     "category": "持仓需求验证",
     "url": "https://www.mi.com/global/event/",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "boj-cgpi-2026-11-12-jst",
@@ -1947,7 +2403,9 @@
     "description": "日本银行确认JST 11月12日08:50发布10月CGPI，换算为洛杉矶11月11日15:50 PST。核对国内企业物价、进口价格和日元计价成本压力，结合USD/JPY评估Nintendo与日本科技持仓的成本背景；单月CGPI不替代公司销量、内存成本和毛利证据。",
     "category": "宏观-日本",
     "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "nintendo-japan-bundle-2026-11-12-jst",
@@ -1958,7 +2416,10 @@
     "category": "持仓产品与需求",
     "url": "https://www.nintendo.com/jp/hardware/switch2/lineup/choose-bundle/index.html",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-treasury-30y-auction-2026-11-12",
@@ -1968,7 +2429,9 @@
     "description": "美国财政部季度再融资公告确认美东11月12日13:00、洛杉矶10:00 PST拍卖250亿美元30年期国债。核对尾部/穿透、投标倍数、间接投标人与一级交易商获配，重点观察长端期限溢价和高估值资产资本成本；与3年、10年拍卖共同评估供给吸收。",
     "category": "宏观-美国国债",
     "url": "https://home.treasury.gov/news/press-releases/sb0678",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "amat-fy26-q4-earnings-2026-11-12",
@@ -1978,7 +2441,10 @@
     "description": "Applied Materials官方确认美东11月12日16:30、洛杉矶13:30 PST举行FY2026 Q4财报会。作为Kioxia和半导体资本开支旁证，检查存储设备收入、NAND/DRAM客户投资、先进封装、服务收入、订单和下一季指引；设备需求不能直接替代Kioxia供给纪律、ASP、bits或普通自由现金流。",
     "category": "持仓同行财报",
     "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-report-fourth-quarter-and-fiscal-2026-results",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-ppi-2026-11-13",
@@ -1988,7 +2454,9 @@
     "description": "BLS正式日历确认美东11月13日08:30、洛杉矶05:30 PST发布10月PPI。核对最终需求、核心PPI、商品与服务价格和历史修订，结合CPI更新通胀、利率与Market Level；单月上行或下行不自动触发部署。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "eurozone-gdp-q3-second-estimate-2026-11-13",
@@ -1998,7 +2466,9 @@
     "category": "宏观-欧洲",
     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-30102026-ap",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "hong-kong-gdp-q3-revised-2026-11-13",
@@ -2008,7 +2478,9 @@
     "category": "宏观-中国香港",
     "url": "https://www.censtatd.gov.hk/",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "softbank-group-fy26-q2-earnings-2026-11-10-jst",
@@ -2018,7 +2490,10 @@
     "description": "SoftBank Group确认JST 11月10日15:30披露业绩、16:30举行说明会，对应洛杉矶11月9日22:30和23:30 PST，本事件覆盖两段。作为AI资本供给与项目融资旁证，检查Vision Fund/Arm估值、已承诺投资中的实际出资、流动性、债务与后续融资来源；资本承诺不能直接替代算力上电、客户付费或SpaceX自身税后ROIC。",
     "category": "观察名单同行财报",
     "url": "https://group.softbank/en/event/earnings_2026q2",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "hon-hai-fy26-q3-investor-conference-2026-11-12-tpe",
@@ -2028,7 +2503,10 @@
     "description": "鸿海公告台北时间11月12日15:00召开2026Q3法人说明会，换算为洛杉矶11月11日23:00 PST。作为AI服务器、电力与存储需求read-through，检查AI整机柜交付、客户验收、收入确认时点、利润率、库存与下一季展望；机架出货不能直接证明Kioxia企业SSD实现ASP、现代电气订单或潍柴发电设备利润归属。",
     "category": "持仓同行财报",
     "url": "https://www.honhai.com/en-us/investor-relations/investor-relations-activities/event-calendar",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "nebius-q3-earnings-2026-11-12",
@@ -2038,7 +2516,10 @@
     "description": "Nebius官方确认11月12日美股盘前披露Q3业绩，并于美东08:00、洛杉矶05:00 PST举行电话会。与CoreWeave交叉核对已签容量中已上电/开始计费比例、收入与ARR质量、客户集中、资本开支、融资成本和现金消耗；订单或ARR增长不能单独证明完整Capex/GW及税后ROIC。",
     "category": "观察名单同行财报",
     "url": "https://nebius.com/newsroom/nebius-group-announces-date-of-third-quarter-2026-results-and-conference-call",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "nvidia-sc26-special-address-2026-11-16",
@@ -2048,7 +2529,10 @@
     "description": "NVIDIA官方确认SC26特别演讲于芝加哥时间11月16日16:00–17:00举行，即洛杉矶14:00–15:00 PST。检查Vera Rubin及HPC/AI平台产品节奏、量产与交付时间、网络和系统级路线图；产品发布只更新供给与技术时间线，不能替代客户上电、付费及持仓公司的利润现金验证。",
     "category": "持仓同行产品与技术",
     "url": "https://www.nvidia.com/en-us/events/supercomputing/",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "nvidia-fy27-q3-earnings-2026-11-17",
@@ -2058,7 +2542,10 @@
     "description": "NVIDIA官方确认约洛杉矶11月17日13:20 PST发布FY2027 Q3业绩、14:00举行电话会。财报前冻结市场预期；随后核对收入、数据中心、毛利率、下一季指引、Blackwell/Rubin交付、网络业务和云客户资本开支。作为Kioxia、现代电气、潍柴及SpaceX AI链的重要交叉证据，但GPU出货不能替代各公司的订单、验收、实现价格和现金回报。",
     "category": "持仓同行财报",
     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "nvidia-post-earnings-cross-asset-review-2026-11-18",
@@ -2069,7 +2556,9 @@
     "category": "市场-财报后验证",
     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/default.aspx",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "fomc-october-minutes-2026-11-18",
@@ -2079,7 +2568,9 @@
     "description": "美联储官方日历确认美东11月18日14:00、洛杉矶11:00 PST发布10月27–28日会议纪要。核对委员对通胀、就业、资产负债表和后续政策门槛的分歧；纪要基于会议时的信息集，需结合会后CPI/PPI解释，并与英伟达财报后上午的行业表现分开归因。",
     "category": "宏观-美国央行",
     "url": "https://www.federalreserve.gov/monetarypolicy.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-cpi-2026-11",
@@ -2089,7 +2580,9 @@
     "description": "BLS正式日历。核对核心通胀、住房和服务价格，更新利率、美元与Market Level。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/2026/home.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-activity-2026-11",
@@ -2099,7 +2592,9 @@
     "description": "北京时间11月16日10:00，洛杉矶11月15日18:00 PST。核对社零、工业、固定资产和地产，映射小米/复旦/H3C。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "circana-us-games-october-2026-release-2026-11-19",
@@ -2109,7 +2604,10 @@
     "category": "持仓行业数据",
     "url": "https://bsky.app/profile/matpiscatella.bsky.social/post/3mx7mcg5ias2o",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-pce-2026-11-25",
@@ -2119,7 +2617,9 @@
     "description": "BEA正式日历确认三组数据同在08:30 ET发布，对应PST 05:30。核对GDP内部结构、私人国内最终销售、企业利润、核心PCE、实际消费与实际收入；用于更新利率路径、盈利环境和Market Level，不把单项数据机械转化为部署动作。",
     "category": "宏观-美国",
     "url": "https://www.bea.gov/news/schedule",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-pmi-2026-11",
@@ -2129,7 +2629,9 @@
     "description": "北京时间11月30日09:30，洛杉矶11月29日17:30 PST。核对新订单、出口订单、生产、出厂价和服务业活动；同看沪深北交易所北京时间11月30日起将融资买入最低保证金由100%调至80%后的成交和资金反应。政策影响流动性，不能替代企业需求或盈利验证。上交所说明：https://star.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261122_10838649.shtml",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "memory-monthly-review-2026-11",
@@ -2138,7 +2640,9 @@
     "description": "复核合约价、NAND现货、Enterprise SSD价格/库存、供给纪律和旧制程分化，并单列NOR/SLC NAND；更新上海复旦NVM需求、价格/毛利、订单和代工成本传导。铠侠另核订单、实际出货、客户验收、同规格净售价、单位成本及回款，区分股价止稳、行业供需见底和公司盈利见底。11月26日公布的NVIDIA Storage-Next演示属于概念验证，不能计入量产订单；仅在客户采用、批量交付及收入可验证时更新经营假设。公司公告：https://apac.kioxia.com/en-apac/business/news/2026/20261126-1.html",
     "category": "存储监测",
     "url": "https://www.trendforce.com/presscenter/news/semiconductors/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-jpx-ffw-step2-2026-11-30",
@@ -2148,7 +2652,10 @@
     "description": "JPX确认铠侠自由流通权重在日本11月最后交易日第二阶段调整至0.5。仅在11月30日09:00 JST（11月29日16:00 PST）东京开盘设置单点复核。检查指数资金、成交量与供给吸收，必要时另看收盘竞价数据；被动流量和股价变化不等于订单或盈利变化。",
     "category": "持仓供给与指数",
     "url": "https://www.jpx.co.jp/news/6030/20260710-01.html",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "us-payrolls-2026-12",
@@ -2158,7 +2665,9 @@
     "description": "BLS正式日历确认12月4日08:30 EST（05:30 PST）。核对就业、失业率、时薪、平均工时和前值修订，并观察实际利率、信用与广度是否同向；分开盘中波动与收盘Market Level。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "spacex-unlock-2026-12-08",
@@ -2168,7 +2677,10 @@
     "description": "约7.976亿股新增理论出售资格，累计理论可流通约53.304亿股。检查解禁后真实供给、原股东变现、成交/折价与长期资金承接，并与AI Capex和业务兑现分开判断。年底前解禁未充分消化仍不构成部署依据。",
     "category": "解禁与供给",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041013/japanfwp_06042026.htm",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "china-cpi-ppi-2026-12",
@@ -2178,7 +2690,9 @@
     "description": "北京时间12月9日9:30，洛杉矶12月8日17:30 PST。核对消费与生产资料价格，映射小米和科技硬件链。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "fomc-decision-2026-12-09",
@@ -2188,7 +2702,9 @@
     "description": "美联储正式会议，含SEP和记者会。核对利率、核心通胀、就业和风险分布，更新SGOV收益率、美元与Market Level。",
     "category": "宏观-美国",
     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-cpi-2026-12",
@@ -2198,17 +2714,21 @@
     "description": "BLS正式日历。核对核心通胀、住房和服务价格，更新利率与Market Level。",
     "category": "宏观-美国",
     "url": "https://www.bls.gov/schedule/2026/home.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-activity-2026-12",
     "start_utc": "2026-12-15T02:00:00Z",
     "duration_minutes": 45,
     "summary": "[宏观][已确认] 中国11月经济活动数据",
-    "description": "北京时间12月15日10:00，洛杉矶12月14日18:00 PST。核对社零、工业、固定资产和地产，映射小米/复旦/H3C。",
+    "description": "北京时间12月15日10:00，洛杉矶12月14日18:00 PST。核对社零、工业、固定资产和地产，映射小米、复旦与百胜中国的终端需求；宏观改善不等于单家公司订单兑现。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "boj-decision-2026-12-18-jst",
@@ -2219,7 +2739,9 @@
     "category": "宏观-日本",
     "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-pce-2026-12-23",
@@ -2229,7 +2751,9 @@
     "description": "BEA正式日历。核对核心PCE、实际消费和收入，更新利率与Market Level。",
     "category": "宏观-美国",
     "url": "https://www.bea.gov/news/schedule",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-pmi-2026-12",
@@ -2239,16 +2763,20 @@
     "description": "北京时间12月31日9:30，洛杉矶12月30日17:30 PST。核对新订单、生产、价格和服务业活动。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/sj/fbrc/bnxxfb/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "memory-monthly-review-2026-12",
     "date": "2026-12-31",
     "summary": "[存储][研究检查] 12月存储价格与Kioxia/复旦年末复核",
-    "description": "年末复核合约价、NAND现货、Enterprise SSD价格/库存、2027供给纪律和旧制程分化，并单列NOR/SLC NAND。更新Kioxia bit growth、ASP、库存、capex、Enterprise SSD/HBF及HBM替代；同步复核上海复旦NVM需求、价格/毛利、订单和代工成本传导。",
+    "description": "年末复核DRAM/NAND合约价及环比涨速变化、eSSD价格和库存、2027供给纪律，单列NOR/SLC NAND。Kioxia核对企业盘实际交付GB、净ASP、采购承诺及回款、cost/bit、普通FCF；区分产能预分配和有约束力的LTA。上海复旦核对料号交付与复购、NVM净价差、FPGA订单、毛利及现金回收。Dell等下游订单只能作为交叉证据。",
     "category": "存储监测",
     "url": "https://www.trendforce.com/presscenter/news/semiconductors/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-gp1-sample-deadline-2026-12-31",
@@ -2258,7 +2786,10 @@
     "category": "持仓产品验证",
     "url": "https://apac.kioxia.com/en-apac/business/news/2026/20260804-1.html",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "us-china-trade-truce-expiry-check-2027-01-10",
@@ -2268,7 +2799,11 @@
     "category": "宏观-中美政策",
     "url": "https://ustr.gov/countries-regions/china-mongolia-taiwan/peoples-republic-china",
     "status": "TENTATIVE",
-    "alarms": ["-P30D", "-P7D", "-P1D"]
+    "alarms": [
+      "-P30D",
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "nintendo-q3-date-check-2027-01-25",
@@ -2278,17 +2813,23 @@
     "category": "持仓财报",
     "url": "https://www.nintendo.co.jp/ir/en/schedule/index.html",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-q3-date-check-2027-01-15",
     "date": "2027-01-15",
     "summary": "[持仓][研究检查] Kioxia FY26 Q3日期与LTA核验",
-    "description": "官方IR年度节奏只确认FY26 Q3业绩在2027年2月发布，具体日期与时刻TBA；本节点提前核对IR News，确认后新增精确JST/PST事件。财报重点检查高价是否压制需求、客户库存、bits与份额、Enterprise SSD、BiCS cost/bit、普通FCF，以及LTA是否从目标/讨论进入有约束力的签约。",
+    "description": "本节点为提前核对IR的研究日，不是财报公告日。业绩预计2027年2月发布，具体日期与时刻TBA。重点检查eSSD实际交付GB、净ASP、客户库存与回款、bits与份额、BiCS cost/bit、普通FCF、CY27利润路径及LTA约束力。",
     "category": "持仓财报",
     "url": "https://www.kioxia-holdings.com/en-jp/ir/calendar.html",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "spacex-q4-date-check-2027-01-26",
@@ -2298,7 +2839,10 @@
     "category": "观察名单",
     "url": "https://www.sec.gov/edgar/browse/?CIK=1181412&owner=exclude",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "spacex-extended-unlock-2027-03-18",
@@ -2308,7 +2852,10 @@
     "description": "延长锁定池额外10%约1.760亿股取得理论出售资格，不含Musk股份。检查Form 144、大宗折价、成交量和长期资金承接。",
     "category": "解禁与供给",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041013/japanfwp_06042026.htm",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "spacex-q1-date-check-2027-04-20",
@@ -2318,7 +2865,10 @@
     "category": "观察名单",
     "url": "https://www.sec.gov/edgar/browse/?CIK=1181412&owner=exclude",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-fy26-investor-day-date-check-2027-04-15",
@@ -2328,17 +2878,23 @@
     "category": "持仓财报与IR",
     "url": "https://www.kioxia-holdings.com/en-jp/ir/calendar.html",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "hd-hyundai-electric-alabama-window-2027-04",
     "date": "2027-04-30",
-    "summary": "[观察名单][预计窗口] HD现代电气阿拉巴马二厂完工",
-    "description": "公司目标为2027年4月完成阿拉巴马第二工厂，本事件是月末检查点而非确认完工日。核对工程/投产爬坡、超高压变压器产能提升、765kV制造测试能力与北美订单兑现。",
+    "summary": "[持仓][预计窗口] HD现代电气阿拉巴马二厂完工",
+    "description": "公司目标为2027年4月完成阿拉巴马第二工厂，本事件为月末检查点而非确认完工日。核对工程、投产爬坡、765kV制造测试、产能利用率、北美订单转正式PO、交付与回款。",
     "category": "观察名单",
     "url": "https://www.prnewswire.com/news-releases/hd-hyundai-electric-expands-us-production-subsidiary-solidifies-leadership-in-north-american-extra-high-voltage-power-transformer-market-302707507.html",
     "status": "TENTATIVE",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "spacex-extended-unlock-2027-05-17",
@@ -2348,7 +2904,10 @@
     "description": "延长锁定池额外10%约1.760亿股取得理论出售资格，不含Musk股份。检查实际减持、注册出售、大宗折价与供给吸收。",
     "category": "解禁与供给",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041013/japanfwp_06042026.htm",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "spacex-366-day-unlock-2027-06-14",
@@ -2358,7 +2917,10 @@
     "description": "合同节点为6月12日周六，公开市场最早6月14日交易。延长锁定池额外20%约3.519亿股取得理论资格；Musk关联人出售仍受Rule 144、申报、Class B转换及可能注册发行约束。",
     "category": "解禁与供给",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041013/japanfwp_06042026.htm",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "spacex-q2-date-check-2027-07-20",
@@ -2368,7 +2930,10 @@
     "category": "观察名单",
     "url": "https://www.sec.gov/edgar/browse/?CIK=1181412&owner=exclude",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-bics10-cm10-ramp-review-2027-h2",
@@ -2378,7 +2943,10 @@
     "category": "持仓技术与产品验证",
     "url": "https://www.kioxia.com/en-jp/about/news/2026/20260703-1.html",
     "status": "TENTATIVE",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "kioxia-cy27-q3-downcycle-test-date-check-2027-10-15",
@@ -2388,7 +2956,10 @@
     "category": "持仓财报",
     "url": "https://www.kioxia-holdings.com/en-jp/ir/calendar.html",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-cy27-q4-downcycle-test-date-check-2028-01-15",
@@ -2398,7 +2969,10 @@
     "category": "持仓财报",
     "url": "https://www.kioxia-holdings.com/en-jp/ir/calendar.html",
     "status": "TENTATIVE",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "kioxia-cy2028-lta-live-test-2028-01-05",
@@ -2407,7 +2981,10 @@
     "description": "公司Investor Day Q&A表示计划以LTA覆盖约50%的CY2028预计出货量，但条款和实际覆盖仍需验证。本节点为年度跟踪启动日，不是公司公告日；核对已签覆盖率、最低采购量/take-or-pay、价格floor或有界重置、取消赔偿、预付款/RPO，以及市场下行时ASP、bits、份额和普通FCF是否获得真实保护。覆盖率数字本身不等于合同有效。",
     "category": "持仓合同验证",
     "url": "https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/event/asset/Investor-Day-2026-Eng-QA.pdf",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "kioxia-k3-operation-window-fy2029",
@@ -2417,7 +2994,10 @@
     "category": "持仓产能与资本开支",
     "url": "https://www.kioxia.com/en-jp/about/news/2026/20260827-2.html",
     "status": "TENTATIVE",
-    "alarms": ["-P30D", "-P7D"]
+    "alarms": [
+      "-P30D",
+      "-P7D"
+    ]
   },
   {
     "uid": "japan-gdp-q3-first-2026-11-16-jst",
@@ -2427,7 +3007,9 @@
     "description": "日本内阁府于日本时间11月16日08:50发布2026年7—9月GDP第一次速报，对应美国西部冬令时11月15日15:50。检查实际GDP、私人消费、资本开支、净出口和GDP平减指数；用于判断日本内需、BOJ路径、USD/JPY及任天堂和日本资产的估值环境。",
     "category": "宏观与汇率",
     "url": "https://www.esri.cao.go.jp/en/sna/kouhyou/kouhyou_top.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-treasury-26w-bill-auction-2026-11-16",
@@ -2437,7 +3019,9 @@
     "description": "CUSIP 912797XD4，非竞争性投标截止08:00 PST、竞争性投标截止08:30 PST；11月19日发行结算，2027年5月20日到期。检查实际中标投资收益率、尾部、投标倍数及与SGOV的税后收益、流动性和提前变现成本差异；不把未结算资金视为当前现金。",
     "category": "防御资产与流动性",
     "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261112_3.pdf",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "w47-holdings-materials-prep-2026-11-16",
@@ -2445,7 +3029,9 @@
     "summary": "[持仓][研究检查] W47持仓资料补齐：现代电气、小米、任天堂",
     "description": "按主投资W47计划补齐三组输入：HD现代电气正式现金流量表及营运资本；小米11月24日业绩拆解模板；任天堂北美假日渠道、折扣与库存基线。该节点只补证据，不因资料不全自行改变公司评级、仓位或交易动作。",
     "category": "持仓研究",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-retail-import-export-prices-2026-11-17",
@@ -2455,7 +3041,9 @@
     "description": "美国10月零售销售与进口/出口价格同刻发布。检查零售控制组、汽车与非店铺销售、进口价格中的能源和非燃料分项；用于判断消费韧性、通胀传导、利率路径及假日季Nintendo、On与YUMC相关需求背景。",
     "category": "宏观与市场Level",
     "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-industrial-production-2026-11-17",
@@ -2465,7 +3053,9 @@
     "description": "美联储G.17正式日程。检查制造业、商业设备、半导体/电子相关产出、公用事业和总产能利用率；用于验证企业周期、AI资本开支扩散及工业需求是否与市场定价一致。",
     "category": "宏观与市场Level",
     "url": "https://www.federalreserve.gov/releases/g17/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "fed-chair-productivity-jobs-conference-2026-11-17",
@@ -2475,7 +3065,9 @@
     "description": "美联储官方日历确认为11月17日12:00 ET（09:00 PST），并非周报表中写的11月16日。检查对AI生产率、就业、通胀与双重使命的表述，以及是否改变12月FOMC和长端利率预期。",
     "category": "宏观与市场Level",
     "url": "https://www.federalreserve.gov/newsevents/2026-november.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "uk-cpi-2026-11-18",
@@ -2485,7 +3077,9 @@
     "description": "ONS确认伦敦时间11月18日07:00发布，对应PST 11月17日23:00。检查headline、core、services和工资敏感分项；用于判断全球核心通胀黏性、主要央行定价与长端利率共振。",
     "category": "宏观与市场Level",
     "url": "https://www.ons.gov.uk/releasecalendar?query=consumer+price&release-type=type-upcoming",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-housing-starts-permits-2026-11-18",
@@ -2495,7 +3089,9 @@
     "description": "美国人口普查局正式日程。检查单户开工、许可、完工及区域分项；用于判断利率敏感需求、住宅投资和长端利率对实体经济的约束。",
     "category": "宏观与市场Level",
     "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-treasury-20y-auction-2026-11-18",
@@ -2505,7 +3101,9 @@
     "description": "新发20年期国债CUSIP 912810UZ9，竞争性投标13:00 ET截止，11月30日结算。检查尾部、投标倍数、间接投标占比与长端收益率反应；长端供给吸收会影响Market Level、成长股估值和防御资产期限选择。",
     "category": "宏观与防御资产",
     "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261112_5.pdf",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-treasury-10y-tips-auction-2026-11-19",
@@ -2515,7 +3113,9 @@
     "description": "2.375% 10年期TIPS重开，CUSIP 91282CRE3，竞争性投标13:00 ET截止，11月30日结算。检查实际收益率、尾部、投标倍数和盈亏平衡通胀反应；用于区分名义利率上升来自实际利率还是通胀补偿。",
     "category": "宏观与防御资产",
     "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261112_4.pdf",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "japan-cpi-2026-11-20-jst",
@@ -2525,7 +3125,9 @@
     "description": "日本总务省统计局确认日本时间11月20日08:30发布，对应PST 11月19日15:30。检查headline、除生鲜核心、除生鲜与能源核心及服务通胀；用于判断BOJ路径、USD/JPY和日本持仓估值环境。",
     "category": "宏观与汇率",
     "url": "https://www.stat.go.jp/english/data/cpi/1582.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "monthly-options-expiry-w47-review-2026-11-20",
@@ -2534,7 +3136,9 @@
     "description": "Cboe日历确认11月20日为标准期权到期日。收盘后复盘指数宽度、VIX、信用利差、长端利率、英伟达财报后扩散及本周持仓验证结果，并完成小米11月24日财报准备；期权到期只作为流动性背景，不独立构成交易信号。",
     "category": "市场Level与组合复盘",
     "url": "https://res-certification.cboe.com/resources/options/Cboe2026OPTIONSCalendar.pdf",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "black-friday-holiday-demand-review-2026-11-27",
@@ -2543,7 +3147,10 @@
     "description": "复核Nintendo硬件/软件库存和折扣、Xiaomi海外终端促销、On全价销售与清库存迹象、YUMC消费与优惠强度。区分销量增长、渠道补库和价格换量；只有能改变收入、毛利、库存或现金流判断的信息才进入thesis，不把单日榜单机械升级为交易信号。",
     "category": "持仓需求与渠道",
     "url": "https://www.nintendo.com/us/whatsnew/nintendo-announces-black-friday-offers-to-help-spread-joy-this-holiday-season/",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "jpx-labor-thanksgiving-closure-2026-11-23",
@@ -2552,7 +3159,9 @@
     "description": "JPX正式假日日历确认11月23日日本现金市场休市，假日衍生品交易亦因BCP测试暂停。铠侠东京现货价格须等11月24日日本开市后更新；周一仅可参考ADR、日元和外围风险资产，不能把陈旧日股报价当成新的市场判断。",
     "category": "市场交易时段",
     "url": "https://www.jpx.co.jp/english/derivatives/rules/holidaytrading/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "eurozone-flash-pmi-2026-11-23",
@@ -2563,7 +3172,9 @@
     "category": "宏观与市场Level",
     "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "uk-flash-pmi-2026-11-23",
@@ -2574,7 +3185,9 @@
     "category": "宏观与市场Level",
     "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-flash-pmi-2026-11-23",
@@ -2585,7 +3198,9 @@
     "category": "宏观与市场Level",
     "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "vnet-q3-2026-earnings-call",
@@ -2595,7 +3210,10 @@
     "description": "世纪互联官方确认11月23日07:00 ET／北京时间20:00召开2026Q3财报会，对应PST 04:00。作为HD现代电气和AI基础设施需求read-through，分列已签未投运容量、客户实际搬入、在役利用率、预付款/回款、资本开支和融资安排；仅有规划容量或签约框架不能替代投运与付款。",
     "category": "观察名单客户财报",
     "url": "https://ir.vnet.com/news-releases/news-release-details/vnet-announce-unaudited-third-quarter-2026-financial-results",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "w48-kioxia-credit-review-2026-11-23",
@@ -2605,7 +3223,9 @@
     "description": "美国常规收盘后记录铠侠ADR与东京现货折价、USD/JPY、可执行买卖价差与结算状态，并更新HY/IG信用利差、SOXX份额与成交量、RSP/IWM及SOXX/QQQ相对强弱。参考位：SPY 701.18／686.75／662.23，RSP 206.86，IWM 256.32；必须看收盘是否守住，区分公司错杀、板块去杠杆与流动性噪声，不因折价或单日下跌机械加仓。",
     "category": "持仓执行条件",
     "url": "https://www.kioxia-holdings.com/en-jp/ir/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "japan-flash-pmi-2026-11-24-jst",
@@ -2616,7 +3236,9 @@
     "category": "宏观与亚洲持仓",
     "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "dicks-fy26-q3-earnings-2026-11-24",
@@ -2626,7 +3248,10 @@
     "description": "Dick's Sporting Goods官方确认11月24日08:00 ET召开FY26 Q3财报会，对应PST 05:00。作为昂跑美国批发与终端需求read-through，检查成熟门店的全价补单、On相关库存和售罄、退货、折扣、Foot Locker整合及假日指引；零售商总销售增长不能替代品牌级正价复购。",
     "category": "持仓同行财报",
     "url": "https://investors.dicks.com/news/press-releases/news-details/2026/DICKS-Sporting-Goods-Inc--Third-Quarter-Results-Call-Scheduled-for-November-24th/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "dell-fy27-q3-earnings-2026-11-24",
@@ -2636,7 +3261,10 @@
     "description": "Dell官方确认11月24日15:30 CST召开财报电话会，对应PST 13:30。作为铠侠和存储需求read-through，检查AI服务器/机架实际交付、客户验收与付款、应收和现金转化、企业存储真实采购、准备性订单、取消或重新定价、组件成本与库存；同行强弱不能直接替代铠侠自身净价、交货和现金验证。",
     "category": "存储同行财报",
     "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1661/dell-technologies-to-hold-conference-call-nov-24-to-discuss-third-quarter-fiscal-2027-financial-results",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "hp-fy26-q4-earnings-2026-11-24",
@@ -2646,7 +3274,10 @@
     "description": "HP官方确认11月24日17:00 ET召开财报电话会，对应PST 14:00。HP已不属于当前持仓，本事件仅作为PC与存储需求read-through：检查PC单位量/ASP、内存和存储成本传导、渠道库存、Personal Systems及Printing利润率和现金流。",
     "category": "存储同行财报",
     "url": "https://investor.hp.com/news-events/news/news-details/2026/HP-Inc--to-Announce-Fourth-Quarter-Fiscal-2026-Earnings-on-November-24-2026-and-to-Attend-Upcoming-Investor-Conferences/default.aspx",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "xiaomi-post-earnings-hk-open-review-2026-11-25",
@@ -2656,7 +3287,9 @@
     "description": "香港时间11月25日09:30、PST 11月24日17:30为小米业绩会后的首个完整港股交易时段。对照财报与电话会信息检查价格、成交量、卖方盈利修订和汽车/手机分部预期变化；市场反应用于识别预期差，不取代公司质量和赔率判断。",
     "category": "持仓财报复盘",
     "url": "https://ir.mi.com/events/event-details/xiaomi-corporation-2026-third-quarter-results-announcement",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "gds-q3-2026-earnings-call",
@@ -2666,7 +3299,10 @@
     "description": "万国数据官方确认11月25日07:00 ET／北京时间20:00召开2026Q3财报会，对应PST 04:00。与世纪互联按同口径比较已签未投运、实际搬入、在役利用率、客户预付款和回款、资本开支及融资；若利用率、搬入和付款同时下降，才构成对数据中心设备需求更强的负面read-through。",
     "category": "观察名单客户财报",
     "url": "https://investors.gds-services.com/news-releases/news-release-details/gds-report-third-quarter-2026-financial-results-open-us-market",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "fed-beige-book-2026-11-25",
@@ -2676,7 +3312,9 @@
     "description": "美联储正式日历确认14:00 ET发布，对应PST 11:00。检查消费、就业、工资、价格、信贷、制造业和地区分化，结合当天GDP/PCE评估增长与通胀组合；用于Market Level与防御资产期限判断，不直接触发股票交易。",
     "category": "宏观与市场Level",
     "url": "https://www.federalreserve.gov/newsevents/2026-november.htm",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "w48-midweek-flow-validation-2026-11-25",
@@ -2686,7 +3324,9 @@
     "description": "本周最后一个高信息量的美国完整交易日收盘复核。将世纪互联、Dell、万国数据的交付/验收/付款证据与PCE后的利率反应合并，检查SPY是否守住701.18或失守686.75，RSP/IWM是否守住206.86／256.32，SOXX/QQQ是否止跌，以及HY/IG信用利差是否停止扩大。只有广度、信用和公司现金流共同改善，才把反抽升级为可持续止稳判断；黑五半日行情不能替代本次验证。",
     "category": "市场Level与资金流",
     "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "bok-rate-decision-2026-11-26",
@@ -2696,7 +3336,9 @@
     "category": "宏观与韩国观察名单",
     "url": "https://www.bok.or.kr/eng/main/contents.do?menuNo=400020",
     "status": "TENTATIVE",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "fudan-q3-question-deadline-2026-11-26",
@@ -2706,7 +3348,10 @@
     "description": "公司公告确认问题须在北京时间11月26日16:00前提交，对应PST 11月26日00:00。问题优先覆盖SLC实际成交净价、出货量与单位成本、回款与付款条件、渠道库存及FPGA重复采购；只提交能区分真实盈利质量与会计表象的问题。",
     "category": "持仓说明会准备",
     "url": "http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-14/688385_20261114_I888.pdf",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "ecb-october-accounts-2026-11-26",
@@ -2716,7 +3361,9 @@
     "description": "ECB正式周历确认11月26日13:30 CET发布10月28–29日货币政策会议纪要，对应PST 04:30。检查增长、通胀、汇率与政策分歧，作为全球利率和风险偏好的补充，不单独决定组合部署。",
     "category": "宏观与市场Level",
     "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "us-thanksgiving-market-closure-2026-11-26",
@@ -2725,7 +3372,9 @@
     "description": "NYSE正式交易日历确认美国股票市场11月26日感恩节休市。亚洲与欧洲信息仍会累积，但美国现货价格和流动性无法提供当日验证；不要用假日ADR或场外稀疏成交替代正常市场信号。",
     "category": "市场交易时段",
     "url": "https://www.nyse.com/markets/hours-calendars",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "tokyo-cpi-2026-11-27-jst",
@@ -2735,7 +3384,9 @@
     "description": "日本官方统计发布日历确认日本时间11月27日08:30发布，对应PST 11月26日15:30。检查headline、除生鲜核心、除生鲜与能源核心及服务通胀，评估BOJ路径、USD/JPY以及任天堂和铠侠的汇率与估值环境。",
     "category": "宏观与汇率",
     "url": "https://www.e-stat.go.jp/release-calendar/detail/00200573/202611270830",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "china-industrial-profits-2026-11-27",
@@ -2745,7 +3396,9 @@
     "description": "国家统计局2026年发布日程确认北京时间11月27日09:30公布，对应PST 11月26日17:30。检查利润增速、利润率、应收账款、库存及电子设备制造业分项，用于复核小米、复旦、紫光/H3C及中国制造业需求共因子。",
     "category": "宏观-中国",
     "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "fudan-q3-briefing-2026-11-27",
@@ -2755,7 +3408,10 @@
     "description": "公司公告确认北京时间11月27日16:00–17:00举行第三季度业绩说明会，对应PST 00:00–01:00。重点核对SLC实际成交净价、出货量与单位成本、现金回款和付款条件、渠道库存、FPGA重复采购及管理层对Q4与2027年的可验证指引；不以口头乐观替代量化证据。",
     "category": "持仓业绩说明会",
     "url": "http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-14/688385_20261114_I888.pdf",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "times-electric-q3-question-deadline-2026-11-27",
@@ -2765,7 +3421,10 @@
     "description": "公司公告确认北京时间11月27日16:00前征集问题，对应PST 00:00。优先询问Q4经营现金流是否超过人民币2.1亿元并推动全年转正、严格自由现金流、轨交与功率半导体现金转化，以及关联方/集团业务的回款质量。",
     "category": "持仓说明会准备",
     "url": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688187",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "nyse-early-close-2026-11-27",
@@ -2775,7 +3434,9 @@
     "description": "NYSE正式日历确认感恩节后11月27日13:00 ET提前收盘，对应PST 10:00。低流动性和缩短交易时段可能放大价差与单日波动；任何执行前先核对真实买卖盘、结算与平台可用资金，不把假日行情当成充分价格发现。",
     "category": "市场交易时段",
     "url": "https://www.nyse.com/markets/hours-calendars",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "times-electric-q3-briefing-2026-11-30",
@@ -2785,7 +3446,10 @@
     "description": "公司公告确认北京时间11月30日16:00–17:00举行第三季度业绩说明会，对应PST 00:00–01:00。优先核对已验收轨交项目及旧应收的实际回款和账期、票据贴现及应付变化、功率半导体扣补助后盈利与产品组合；区分全年经营现金流和自由现金流转正门槛。说明会回答须与报表现金流交叉验证。",
     "category": "持仓业绩说明会",
     "url": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688187",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
   },
   {
     "uid": "w49-post-holiday-flow-credit-review-2026-11-30",
@@ -2795,7 +3459,9 @@
     "description": "在感恩节后首个完整美股交易日收盘，比较等权与市值加权标普、小盘及半导体相对表现、涨跌家数和新低家数。核对CCC及以下、广谱高收益和投资级OAS的数据日期，并复核AI项目再融资、10年实际收益率、SOFR相对IORB及台韩现货/期货资金流。区分月底单日波动与跨月持续压力；数据未更新则待补，不把一日反弹视为盈利修复。",
     "category": "市场Level与资金流",
     "url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "globalfoundries-ubs-fireside-2026-12-01",
@@ -2805,16 +3471,21 @@
     "description": "格芯IR确认12月1日14:55 EST（11:55 PST）开始并提供直播，日历仅预留发言时段。重点查硅光及SiGe哪些项目已由设计导入转为客户付费的规模出货、何时确认收入、能否抵消手机业务走弱；同步核对产能利用率、毛利、客户预付款与毛资本开支，区分扣除资本开支后的现金流和含政府补助等调整的公司口径。远期年化目标不当作已实现收入；与同日AWS和Marvell交叉核对，同一项目不重复计作独立证据。",
     "category": "观察名单公司会议",
     "url": "https://investors.gf.com/events/event-details/ubs-global-technology-and-ai-conference",
-    "alarms": ["-P1D", "-PT30M"]
+    "alarms": [
+      "-P1D",
+      "-PT30M"
+    ]
   },
   {
     "uid": "xiaomi-ev-november-demand-review-2026-12-02",
     "date": "2026-12-02",
     "summary": "[持仓][研究检查] 小米汽车11月交付、终端动销与库存复核",
-    "description": "单日研究提醒，不是公司公告日。核对小米官方是否公布11月交付及车型结构，结合可验证的终端注册、交车周期、折扣和库存线索；按同口径跟踪单车毛利和已披露库存。交付量、积压订单、分部总存货和滞销整车不是同一个指标；未披露的库龄、整车库存及单车利润单列待核。",
+    "description": "单日研究提醒，不是公司公告日。核对11月官方交付与车型结构、终端注册、交车周期、折扣、库存；同口径跟踪单车毛利、营运资金、库存周转及现金回收。交付、积压订单、分部存货和滞销整车不能混用；未披露数据单列待核。",
     "category": "持仓需求与渠道",
     "url": "https://ir.mi.com/",
-    "alarms": ["-P1D"]
+    "alarms": [
+      "-P1D"
+    ]
   },
   {
     "uid": "globalfoundries-nasdaq-investor-conference-2026-12-08",
@@ -2824,7 +3495,10 @@
     "description": "格芯IR确认12月8日06:00 EST（03:00 PST）开始并提供直播，日历仅预留发言时段。与12月1日UBS发言逐项核对，只记录有增量的硅光量产、利用率、客户预付、扩产资金来源和资本开支证据；不将重复表述当成独立确认。",
     "category": "观察名单公司会议",
     "url": "https://investors.gf.com/events/event-details/55th-annual-nasdaq-investor-conference",
-    "alarms": ["-P1D", "-PT30M"]
+    "alarms": [
+      "-P1D",
+      "-PT30M"
+    ]
   },
   {
     "uid": "ratingdog-china-manufacturing-pmi-2026-11",
@@ -2955,6 +3629,48 @@
     "description": "以单日复核点代替跨多周促销窗口。检查促销结束后的正常周销量、Switch 2实际零售价与渠道库存、硬件/软件attach rate、第一方软件利润贡献和现金回收；区分需求前置、折扣换量与可持续sell-through，不因单周榜单机械调整thesis。",
     "category": "持仓需求与渠道",
     "url": "https://www.nintendo.com/us/whatsnew/",
-    "alarms": ["-P7D", "-P1D"]
+    "alarms": [
+      "-P7D",
+      "-P1D"
+    ]
+  },
+  {
+    "uid": "micron-fy27-q1-earnings-call-2026-12-17",
+    "start_utc": "2026-12-17T21:30:00Z",
+    "duration_minutes": 60,
+    "summary": "[存储][已确认] Micron FY27 Q1财报电话会（PST 13:30）",
+    "description": "Micron 11月19日公告确认12月17日14:30 MST（13:30 PST）电话会。核对NAND/eSSD实际出货、净ASP、客户库存、供给及capex、毛利与现金流；区分DRAM/HBM拉动和NAND自身经济性，并与Kioxia、复旦和终端硬件成本交叉核对。",
+    "category": "存储",
+    "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+    "alarms": [
+      "-P1D",
+      "-PT30M"
+    ]
+  },
+  {
+    "uid": "us-cpi-2027-01",
+    "start_utc": "2027-01-13T13:30:00Z",
+    "duration_minutes": 45,
+    "summary": "[宏观][已确认] 美国12月CPI（PST 05:30）",
+    "description": "BLS日历列明1月13日08:30 EST。核对核心通胀、住房与服务价格、实际利率和信用反应，不凭单一数据自动切换市场Level。",
+    "category": "宏观-美国",
+    "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+    "alarms": [
+      "-PT30M"
+    ]
+  },
+  {
+    "uid": "fomc-decision-2027-01-27",
+    "start_utc": "2027-01-27T19:00:00Z",
+    "duration_minutes": 90,
+    "summary": "[宏观][预计窗口] FOMC 1月利率决议（PST 11:00）",
+    "description": "美联储公布2027年暂定会议日程为1月26–27日，常规决议时间1月27日14:00 EST；临近复核。核对利率路径、实际利率、就业通胀及信用流动性。",
+    "category": "宏观-美国",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250905a.htm",
+    "status": "TENTATIVE",
+    "alarms": [
+      "-P1D",
+      "-PT30M"
+    ]
   }
 ]

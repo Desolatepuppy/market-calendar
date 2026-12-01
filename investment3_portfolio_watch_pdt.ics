@@ -486,15 +486,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hd-hyundai-electric-monthly-review-2026@desolatepuppy.github.io
-DTSTAMP:20261128T205318Z
+DTSTAMP:20261201T150500Z
 DTSTART;TZID=America/Los_Angeles:20260828T080000
 DTEND;TZID=America/Los_Angeles:20260828T084500
-SUMMARY:[观察名单][研究检查] HD现代电气订单与产能月检
-DESCRIPTION:每月最后一个星期五核对公司IR/KRX的下一财报
- 正式日期、北美及全球大单从框架合同到PO的转化、积
- 压订单、利润率、阿拉巴马扩产进度和2027—28盈利修订
- 。仍为0仓研究席位；公司质量、赔率与市场流动性必须
- 分别判断。
+SUMMARY:[持仓][研究检查] HD现代电气订单与产能月检
+DESCRIPTION:每月最后一个星期五核对IR/KRX财报日期、框架
+ 协议转正式PO、积压订单、交付、回款、利润率、阿拉
+ 巴马扩产及2027—28盈利修订。区分意向、正式订单与收
+ 入确认；新增研究证据不等于部署信号。
 CATEGORIES:观察名单
 URL:https://www.hd-hyundaielectric.com/elect/en/IR/IRdata1.jsp
 RRULE:FREQ=MONTHLY;COUNT=12;BYDAY=-1FR
@@ -5242,13 +5241,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:china-activity-2026-12@desolatepuppy.github.io
-DTSTAMP:20261128T205318Z
+DTSTAMP:20261201T150500Z
 DTSTART;TZID=America/Los_Angeles:20261214T180000
 DTEND;TZID=America/Los_Angeles:20261214T184500
 SUMMARY:[宏观][已确认] 中国11月经济活动数据
 DESCRIPTION:北京时间12月15日10:00，洛杉矶12月14日18:00 PST。
- 核对社零、工业、固定资产和地产，映射小米/复旦/H3C
- 。
+ 核对社零、工业、固定资产和地产，映射小米、复旦与
+ 百胜中国的终端需求；宏观改善不等于单家公司订单兑
+ 现。
 CATEGORIES:宏观-中国
 URL:https://www.stats.gov.cn/sj/fbrc/bnxxfb/
 STATUS:CONFIRMED
@@ -5319,16 +5319,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:memory-monthly-review-2026-12@desolatepuppy.github.io
-DTSTAMP:20261128T205318Z
+DTSTAMP:20261201T150500Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[存储][研究检查] 12月存储价格与Kioxia/复旦年末复
  核
-DESCRIPTION:年末复核合约价、NAND现货、Enterprise SSD价格/库
- 存、2027供给纪律和旧制程分化，并单列NOR/SLC NAND。更新
- Kioxia bit growth、ASP、库存、capex、Enterprise SSD/HBF及HBM替代
- ；同步复核上海复旦NVM需求、价格/毛利、订单和代工成
- 本传导。
+DESCRIPTION:年末复核DRAM/NAND合约价及环比涨速变化、eSSD价
+ 格和库存、2027供给纪律，单列NOR/SLC NAND。Kioxia核对企业
+ 盘实际交付GB、净ASP、采购承诺及回款、cost/bit、普通FCF
+ ；区分产能预分配和有约束力的LTA。上海复旦核对料号
+ 交付与复购、NVM净价差、FPGA订单、毛利及现金回收。Del
+ l等下游订单只能作为交叉证据。
 CATEGORIES:存储监测
 URL:https://www.trendforce.com/presscenter/news/semiconductors/
 STATUS:CONFIRMED
@@ -5425,15 +5426,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kioxia-q3-date-check-2027-01-15@desolatepuppy.github.io
-DTSTAMP:20261128T205318Z
+DTSTAMP:20261201T150500Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[持仓][研究检查] Kioxia FY26 Q3日期与LTA核验
-DESCRIPTION:官方IR年度节奏只确认FY26 Q3业绩在2027年2月发
- 布，具体日期与时刻TBA；本节点提前核对IR News，确认后
- 新增精确JST/PST事件。财报重点检查高价是否压制需求、
- 客户库存、bits与份额、Enterprise SSD、BiCS cost/bit、普通FCF
- ，以及LTA是否从目标/讨论进入有约束力的签约。
+DESCRIPTION:本节点为提前核对IR的研究日，不是财报公告
+ 日。业绩预计2027年2月发布，具体日期与时刻TBA。重点
+ 检查eSSD实际交付GB、净ASP、客户库存与回款、bits与份额
+ 、BiCS cost/bit、普通FCF、CY27利润路径及LTA约束力。
 CATEGORIES:持仓财报
 URL:https://www.kioxia-holdings.com/en-jp/ir/calendar.html
 STATUS:TENTATIVE
@@ -5557,15 +5557,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hd-hyundai-electric-alabama-window-2027-04@desolatepuppy.github.io
-DTSTAMP:20261128T205318Z
+DTSTAMP:20261201T150500Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:[观察名单][预计窗口] HD现代电气阿拉巴马二厂完
- 工
+SUMMARY:[持仓][预计窗口] HD现代电气阿拉巴马二厂完工
 DESCRIPTION:公司目标为2027年4月完成阿拉巴马第二工厂，
- 本事件是月末检查点而非确认完工日。核对工程/投产爬
- 坡、超高压变压器产能提升、765kV制造测试能力与北美
- 订单兑现。
+ 本事件为月末检查点而非确认完工日。核对工程、投产
+ 爬坡、765kV制造测试、产能利用率、北美订单转正式PO、
+ 交付与回款。
 CATEGORIES:观察名单
 URL:https://www.prnewswire.com/news-releases/hd-hyundai-electric-expands-
  us-production-subsidiary-solidifies-leadership-in-north-american-extra-hi
@@ -6713,17 +6712,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:xiaomi-ev-november-demand-review-2026-12-02@desolatepuppy.github.io
-DTSTAMP:20261128T205318Z
+DTSTAMP:20261201T150500Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[持仓][研究检查] 小米汽车11月交付、终端动销与
  库存复核
-DESCRIPTION:单日研究提醒，不是公司公告日。核对小米官
- 方是否公布11月交付及车型结构，结合可验证的终端注
- 册、交车周期、折扣和库存线索；按同口径跟踪单车毛
- 利和已披露库存。交付量、积压订单、分部总存货和滞
- 销整车不是同一个指标；未披露的库龄、整车库存及单
- 车利润单列待核。
+DESCRIPTION:单日研究提醒，不是公司公告日。核对11月官
+ 方交付与车型结构、终端注册、交车周期、折扣、库存
+ ；同口径跟踪单车毛利、营运资金、库存周转及现金回
+ 收。交付、积压订单、分部存货和滞销整车不能混用；
+ 未披露数据单列待核。
 CATEGORIES:持仓需求与渠道
 URL:https://ir.mi.com/
 STATUS:CONFIRMED
@@ -7014,6 +7012,76 @@ DESCRIPTION:投资日历事件提醒
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:投资日历事件提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:micron-fy27-q1-earnings-call-2026-12-17@desolatepuppy.github.io
+DTSTAMP:20261201T150500Z
+DTSTART;TZID=America/Los_Angeles:20261217T133000
+DTEND;TZID=America/Los_Angeles:20261217T143000
+SUMMARY:[存储][已确认] Micron FY27 Q1财报电话会（PST 13:30）
+DESCRIPTION:Micron 11月19日公告确认12月17日14:30 MST（13:30 PST
+ ）电话会。核对NAND/eSSD实际出货、净ASP、客户库存、供
+ 给及capex、毛利与现金流；区分DRAM/HBM拉动和NAND自身经
+ 济性，并与Kioxia、复旦和终端硬件成本交叉核对。
+CATEGORIES:存储
+URL:https://investors.micron.com/news/press-release/2026/Micron-Technolog
+ y-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:投资日历事件提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:投资日历事件提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-cpi-2027-01@desolatepuppy.github.io
+DTSTAMP:20261201T150500Z
+DTSTART;TZID=America/Los_Angeles:20270113T053000
+DTEND;TZID=America/Los_Angeles:20270113T061500
+SUMMARY:[宏观][已确认] 美国12月CPI（PST 05:30）
+DESCRIPTION:BLS日历列明1月13日08:30 EST。核对核心通胀、住
+ 房与服务价格、实际利率和信用反应，不凭单一数据自
+ 动切换市场Level。
+CATEGORIES:宏观-美国
+URL:https://www.bls.gov/schedule/news_release/cpi.htm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:投资日历事件提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fomc-decision-2027-01-27@desolatepuppy.github.io
+DTSTAMP:20261201T150500Z
+DTSTART;TZID=America/Los_Angeles:20270127T110000
+DTEND;TZID=America/Los_Angeles:20270127T123000
+SUMMARY:[宏观][预计窗口] FOMC 1月利率决议（PST 11:00）
+DESCRIPTION:美联储公布2027年暂定会议日程为1月26–27日，
+ 常规决议时间1月27日14:00 EST；临近复核。核对利率路径
+ 、实际利率、就业通胀及信用流动性。
+CATEGORIES:宏观-美国
+URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary20250
+ 905a.htm
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:投资日历事件提醒
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
 ACTION:DISPLAY
 DESCRIPTION:投资日历事件提醒
 END:VALARM
